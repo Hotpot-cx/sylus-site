@@ -1,5 +1,5 @@
 /* ============================================================
-   N109 · 秦彻档案站 — 2026.09 「午夜华筵」视觉改版
+   N109 · 秦彻档案站 — 2026.12 「寂夜花述」活动更新
    Visual language: Shimmering Blend — 深红宝石 / 香槟金 / 奶油白
    Layout: editorial 12-col shell + numbered chapters + deco frames
    ============================================================ */
@@ -2074,7 +2074,7 @@ body {
 }
 
 /* ============================================================
-   ★ 最新活动速报 (2026.09 — 华筵和奏 / 秋绘映眸)
+   ★ 最新活动速报 (2026.12 — 寂夜花述 / 心动挚礼)
    ============================================================ */
 .event-section {
   position: relative;
@@ -4711,7 +4711,7 @@ html.theme-abyss body .global-bg-overlay {
     linear-gradient(180deg, rgba(26, 8, 16, 0.52), rgba(2, 4, 9, 0.9));
 }
 
-/* 深渊主题：参考「深渊回望之下」主视觉——底部岩浆辉光 + 冷灰岩层 */
+/* 暗夜主题：底部暖色辉光 + 冷调岩层 */
 html.theme-abyss body .hero-bg {
   background-image:
     radial-gradient(58% 42% at 50% 112%, rgba(255, 118, 44, 0.55), transparent 68%),
@@ -4745,16 +4745,16 @@ html.theme-abyss body .global-bg-overlay {
     linear-gradient(180deg, rgba(26, 8, 16, 0.52), rgba(2, 4, 9, 0.9));
 }
 
-/* 深渊主题：背景换成「深渊回望之下」主视觉（岩浆 / 火山 / 光束） */
+/* 暗夜主题：背景使用当前活动主视觉 */
 html.theme-abyss body .hero-bg {
-  background-image: url("images/bg_abyss.jpg");
+  background-image: url("images/event_jingye_kv.png");
   background-position: 50% 42%;
   filter: saturate(0.85) contrast(1.15) brightness(0.42);
   transform: scale(1.06) translateZ(0);
 }
 
 html.theme-abyss body .global-bg-slide.active {
-  background-image: url("images/bg_abyss.jpg") !important;
+  background-image: url("images/event_jingye_kv.png") !important;
   background-position: 50% 45%;
   opacity: 0.42;
   filter: saturate(0.8) contrast(1.12) brightness(0.42) blur(1.5px);
@@ -5780,7 +5780,7 @@ html.theme-abyss body .footer {
   color: var(--gold-2);
 }
 
-/* ===== 光手章节（深渊主题专用背景） ===== */
+/* ===== 活动章节（寂夜花述） ===== */
 .interlude {
   position: relative;
   min-height: min(66vh, 620px);
@@ -5793,41 +5793,24 @@ html.theme-abyss body .footer {
   background: radial-gradient(88% 78% at 50% 54%, #0a0510 0%, #040308 72%);
 }
 
-.interlude-hands {
+.interlude-bg {
   position: absolute;
   inset: 0;
   z-index: 0;
-  display: none;
+  background-size: cover;
+  background-position: 50% 34%;
+  filter: saturate(0.82) contrast(1.08) brightness(0.46);
+  transform: scale(1.04);
   pointer-events: none;
 }
 
-html.theme-abyss body .interlude-hands {
-  display: block;
-}
-
-.interlude-hands img {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: min(1150px, 94%);
-  height: auto;
-  transform: translate(-50%, -50%) scale(var(--hs, 1.02));
-  mix-blend-mode: screen;
-  opacity: 0;
-  filter: blur(5px) saturate(1.05);
-  will-change: opacity, transform;
-  user-select: none;
-  -webkit-user-drag: none;
-}
-
-html.theme-abyss body .interlude-hands::after {
+.interlude-bg::after {
   content: "";
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(80% 70% at 50% 50%, transparent 34%, rgba(4, 3, 8, 0.72) 92%),
-    linear-gradient(180deg, rgba(4, 3, 8, 0.72) 0%, transparent 26%, transparent 70%, rgba(4, 3, 8, 0.9) 100%);
-  pointer-events: none;
+    radial-gradient(80% 70% at 50% 50%, transparent 30%, rgba(4, 3, 8, 0.76) 92%),
+    linear-gradient(180deg, rgba(4, 3, 8, 0.78) 0%, transparent 28%, transparent 68%, rgba(4, 3, 8, 0.94) 100%);
 }
 
 .interlude-copy {
@@ -5870,9 +5853,8 @@ html.theme-abyss body .interlude-hands::after {
   .interlude {
     min-height: 62vh;
   }
-  .interlude-hands img {
-    width: 172%;
-    filter: blur(4px) saturate(1.05);
+  .interlude-bg {
+    background-position: 50% 26%;
   }
   .interlude-quote {
     font-size: 22px;

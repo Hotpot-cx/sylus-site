@@ -575,18 +575,18 @@ if (mascot) {
 }
 
 const dialogueMap = {
-  home: "嘎！欢迎来到 N109 区！11.25 主线分线「深渊回望之下」更新，五星「深渊回望」免费领！",
-  event: "嘎嘎！11.25 分线剧情更新 + 危域寻隙免费五星，复刻和混池 11.24 就收尾了，别错过！",
+  home: "嘎！欢迎来到 N109 区！12.18「心动挚礼」累计签到开启，五星「寂夜花述」签到 7 日免费领！",
+  event: "嘎嘎！签到 7 日免费领五星「寂夜花述」，签到 15 日还有钻石、许愿券和快乐巧克力！",
   blend: "嘎？！这杯「酌光特调」闻着就上头……深红石榴、曼陀罗、肉桂，还有一点首领天赋！",
-  cards: "嘎嘎！这里收录了老大从上线到现在的所有卡面！新的「深渊回望」红瞳那张太杀了！",
+  cards: "嘎嘎！这里收录了老大从上线到现在的所有卡面！新的「寂夜花述」也太会了！",
   story: "嘎嘎！这是秦彻老大的故事！暗点首领可不是好惹的！",
   stories: "嘎！这些剧情每一段我都见证了，那天的风很大……",
   birthday: "嘎嘎！！老大的生日派对！蛋糕分我一块！",
   mephisto: "嘎？！这页写的不就是我吗！等等……还有那两个小鬼？！",
   fanart: "嘎嘎！有人在画老大！让我看看帅不帅！",
-  schedule: "嘎嘎！11.24 复刻混池收尾，11.25 分线更新 + 免费五星，12.06 上许愿商店，本鸦把历法背熟了！",
+  schedule: "嘎嘎！12.18 起累计签到领五星「寂夜花述」，2027 上半年预测也排好啦，本鸦把历法背熟了！",
   diy: "嘎！拼豆、吧唧、痛包……小狸花们动起手来，本鸦给你们加油！",
-  frontline: "嘎！前线速报！深渊回望的物料出来了——血火里的红瞳，本鸦吓到羽毛都炸了！",
+  frontline: "嘎！前线速报！「寂夜花述」PV 公开了——那句台词，本鸦听得羽毛都竖起来了！",
   discuss: "嘎！在聊什么？让本鸦也听听！",
 };
 let lastSection = "";
@@ -624,7 +624,7 @@ if (mascot) {
 // ===== Theme Switcher（赤墨 / 象牙 / 深渊）=====
 (function () {
   const THEME_KEY = "sylus-theme";
-  const DEFAULT_THEME = "abyss"; // 活动期默认深渊（主线分线色系）；换成 "scarlet" 即默认日常红金
+  const DEFAULT_THEME = "scarlet"; // 当前默认赤墨（新活动主视觉配色）；活动期可改用 "abyss"
   const VALID = ["scarlet", "ivory", "abyss"];
   const btn = document.getElementById("themeBtn");
   const menu = document.getElementById("themeMenu");
@@ -694,52 +694,6 @@ document.querySelectorAll(".diy-tab").forEach((tab) => {
   });
 });
 
-// ===== 光手章节背景（深渊主题）=====
-(function () {
-  const wrap = document.getElementById("interludeHands");
-  if (!wrap) return;
-  const imgs = Array.prototype.slice.call(wrap.querySelectorAll("img"));
-  const SEQ = [0, 1, 2, 3, 3, 2, 1, 0];
-  const SLOT = 1.8;
-  const N = SEQ.length;
-  const cycle = N * SLOT;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  const tri = (x, c, w) => {
-    const d = Math.abs(x - c) / w;
-    const v = Math.max(0, 1 - d);
-    return v * v * (3 - 2 * v);
-  };
-
-  function weights(p) {
-    const out = [0, 0, 0, 0];
-    for (let j = 0; j < N; j++) {
-      const w = tri(p, j + 0.5, 1.15);
-      const f = SEQ[j];
-      if (w > out[f]) out[f] = w;
-    }
-    const sum = out.reduce((a, b) => a + b, 0) || 1;
-    if (sum > 1) for (let i = 0; i < 4; i++) out[i] /= sum;
-    return out;
-  }
-
-  if (reduce) {
-    imgs[3].style.opacity = "1";
-    return;
-  }
-
-  const t0 = performance.now();
-  function tick(now) {
-    requestAnimationFrame(tick);
-    if (!document.documentElement.classList.contains("theme-abyss")) return;
-    const p = (((now - t0) / 1000) % cycle) / SLOT;
-    const w = weights(p);
-    for (let i = 0; i < 4; i++) imgs[i].style.opacity = w[i].toFixed(3);
-    const ap = p <= 3 ? p / 3 : p <= 4.6 ? 1 : Math.max(0, (N - p) / (N - 4.6));
-    wrap.style.setProperty("--hs", (1.02 + Math.min(1, Math.max(0, ap)) * 0.05).toFixed(4));
-  }
-  requestAnimationFrame(tick);
-})();
 // ===== 前线：官方动态折叠 / 展开 =====
 (function () {
   const col = document.querySelector(".frontline-col--official");
