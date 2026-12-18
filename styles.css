@@ -1,5 +1,5 @@
 /* ============================================================
-   N109 · 秦彻档案站 — 2026.12 「寂夜花述」活动更新
+   N109 · 秦彻档案站 — 2026.12.18 三周年「白首共此约」限定 UI
    Visual language: Shimmering Blend — 深红宝石 / 香槟金 / 奶油白
    Layout: editorial 12-col shell + numbered chapters + deco frames
    ============================================================ */
@@ -2074,7 +2074,7 @@ body {
 }
 
 /* ============================================================
-   ★ 最新活动速报 (2026.12 — 寂夜花述 / 心动挚礼)
+   ★ 三周年活动速报 (2026.12 — 白首共此约 / 密约)
    ============================================================ */
 .event-section {
   position: relative;
@@ -2185,6 +2185,50 @@ body {
   letter-spacing: 0.1em;
   color: var(--gold-2);
   text-shadow: 0 0 16px rgba(var(--gold-2-rgb), 0.7);
+}
+
+/* — 三周年主活动卡（横向大图） — */
+.event-card--spotlight {
+  grid-template-columns: 1fr;
+}
+
+.event-card--spotlight .event-card-media {
+  min-height: 0;
+  aspect-ratio: 16 / 8.4;
+  border-right: none;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.event-card--spotlight .event-card-media img {
+  object-position: 50% 30%;
+}
+
+.event-card--spotlight .event-card-media::after {
+  background: linear-gradient(
+    180deg,
+    rgba(var(--deep-rgb), 0.04) 0%,
+    rgba(var(--deep-rgb), 0.14) 48%,
+    rgba(var(--deep-rgb), 0.84) 100%
+  );
+}
+
+.event-card--spotlight .event-card-body {
+  padding-top: clamp(24px, 2.8vw, 40px);
+}
+
+.event-card--spotlight .event-card-title {
+  font-size: clamp(30px, 4vw, 54px);
+}
+
+.event-card--spotlight .event-card-title span {
+  letter-spacing: 0.32em;
+}
+
+.event-card--spotlight .event-card-stars {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
 }
 
 .event-card-body {
@@ -4747,14 +4791,14 @@ html.theme-abyss body .global-bg-overlay {
 
 /* 暗夜主题：背景使用当前活动主视觉 */
 html.theme-abyss body .hero-bg {
-  background-image: url("images/event_jingye_kv.png");
+  background-image: url("images/event_anniv_kv.jpg");
   background-position: 50% 42%;
   filter: saturate(0.85) contrast(1.15) brightness(0.42);
   transform: scale(1.06) translateZ(0);
 }
 
 html.theme-abyss body .global-bg-slide.active {
-  background-image: url("images/event_jingye_kv.png") !important;
+  background-image: url("images/event_anniv_kv.jpg") !important;
   background-position: 50% 45%;
   opacity: 0.42;
   filter: saturate(0.8) contrast(1.12) brightness(0.42) blur(1.5px);
@@ -4875,6 +4919,155 @@ html.theme-abyss body .footer {
   background: linear-gradient(180deg, rgba(6, 8, 15, 0.4), var(--bg-deep));
 }
 
+/* ===== Anniversary theme（白首 · 三周年限定） ===== */
+html.theme-wedding body {
+  --bg: #06070d;
+  --bg-deep: #02030a;
+  --surface: #0c0d18;
+  --surface-2: #111323;
+  --surface-3: #181b30;
+  --bordeaux: #1b0a17;
+  --claret: #2c0e23;
+  --ruby: #7a2441;
+  --ruby-bright: #e3adbf;
+  --gold: #cbb08c;
+  --gold-2: #efdfc6;
+  --gold-3: #fff8ef;
+  --ink: #f7f2f3;
+  --ink-2: #c5c0cf;
+  --ink-3: #87829a;
+  --on-gold: #171020;
+  --red-glow: rgba(122, 36, 65, 0.16);
+  --glass-bg: rgba(9, 10, 20, 0.48);
+  --glass-bg-light: rgba(14, 16, 30, 0.34);
+  --glass-border: rgba(239, 223, 198, 0.16);
+  --glass-border-glow: rgba(203, 176, 140, 0.32);
+  --shadow-glow: 0 0 0 1px rgba(239, 223, 198, 0.18), 0 26px 70px rgba(3, 4, 14, 0.66);
+  --primary-red: var(--ruby-bright);
+  --light-red: var(--ruby-bright);
+  --dark-red: var(--bordeaux);
+  --accent-gold: var(--gold);
+  --light-gold: var(--gold-2);
+  --text-primary: var(--ink);
+  --text-secondary: var(--ink-2);
+  --text-muted: var(--ink-3);
+  --border: var(--line-soft);
+  --border-light: var(--line);
+  --border-hover: rgba(227, 173, 191, 0.35);
+  --surface-light: var(--surface-2);
+  --surface-raised: var(--surface-2);
+  --accent-purple: #251b3a;
+  --bordeaux-rgb: 27, 10, 23;
+  --claret-rgb: 44, 14, 35;
+  --ruby-rgb: 122, 36, 65;
+  --ruby-bright-rgb: 227, 173, 191;
+  --gold-rgb: 203, 176, 140;
+  --gold-2-rgb: 239, 223, 198;
+  --gold-3-rgb: 255, 248, 239;
+  --ink-rgb: 247, 242, 243;
+  --ink-2-rgb: 197, 192, 207;
+  --deep-rgb: 2, 3, 10;
+  --panel-rgb: 8, 9, 18;
+  --raised-rgb: 17, 19, 35;
+  --base-rgb: 6, 7, 13;
+  --deeper-rgb: 18, 8, 22;
+  --blend-rgb: 35, 10, 30;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+html.theme-wedding body::before {
+  background:
+    radial-gradient(1100px 620px at 84% -8%, rgba(171, 191, 255, 0.2), transparent 62%),
+    radial-gradient(900px 600px at 6% 100%, rgba(227, 173, 191, 0.16), transparent 66%);
+}
+
+html.theme-wedding body .dragon-scale-bg {
+  background-image:
+    repeating-linear-gradient(115deg, rgba(239, 223, 198, 0.045) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(-115deg, rgba(176, 197, 255, 0.04) 0 1px, transparent 1px 11px);
+}
+
+html.theme-wedding body .global-bg-slide.active {
+  background-image: url("images/event_anniv_castle.jpg") !important;
+  background-position: 50% 38%;
+  opacity: 0.26;
+  filter: saturate(0.85) contrast(1.1) brightness(0.42) blur(1px);
+}
+
+html.theme-wedding body .global-bg-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(64% 42% at 50% 100%, rgba(227, 173, 191, 0.14), transparent 72%),
+    radial-gradient(80% 52% at 80% 0%, rgba(144, 166, 255, 0.12), transparent 72%);
+}
+
+html.theme-wedding body .global-bg-overlay {
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(6, 7, 13, 0.35), rgba(6, 7, 13, 0.9) 62%, var(--bg-deep) 100%),
+    linear-gradient(180deg, rgba(27, 10, 23, 0.45), rgba(2, 3, 10, 0.92));
+}
+
+html.theme-wedding body .hero-bg {
+  background-image: url("images/event_anniv_castle.jpg");
+  background-position: 50% 40%;
+  filter: saturate(0.82) contrast(1.08) brightness(0.5);
+  transform: scale(1.045) translateZ(0);
+}
+
+html.theme-wedding body .hero-overlay {
+  background:
+    radial-gradient(82% 72% at 78% 24%, rgba(227, 173, 191, 0.3), transparent 62%),
+    linear-gradient(100deg, rgba(2, 3, 10, 0.96) 8%, rgba(6, 7, 13, 0.74) 48%, rgba(32, 15, 36, 0.58) 100%);
+}
+
+html.theme-wedding body .hero-eyebrow {
+  background: rgba(var(--gold-rgb), 0.08);
+}
+
+html.theme-wedding body .nav-preheat {
+  background: linear-gradient(90deg, #150b1b, #3b1630 42%, #8f3d60 72%, #150b1b);
+  border-bottom-color: rgba(239, 223, 198, 0.34);
+  color: #fff7ef;
+}
+
+html.theme-wedding body .feather svg {
+  fill: rgba(222, 231, 255, 0.13);
+}
+
+html.theme-wedding body .feather-white svg {
+  fill: rgba(255, 243, 225, 0.2);
+}
+
+html.theme-wedding body .blend-wrap {
+  background:
+    radial-gradient(90% 70% at 88% 12%, rgba(227, 173, 191, 0.22), transparent 62%),
+    linear-gradient(155deg, #0b0b18 0%, #2a0e24 34%, #141331 78%, #06070d 100%);
+}
+
+html.theme-wedding body .blend-menu-head,
+html.theme-wedding body .blend-quote,
+html.theme-wedding body .blend-recipe li {
+  color: #fff7ef;
+}
+
+html.theme-wedding body .btn-primary {
+  color: var(--on-gold);
+}
+
+html.theme-wedding body ::selection {
+  background: rgba(227, 173, 191, 0.34);
+  color: #fff7ef;
+}
+
+html.theme-wedding body .footer {
+  background: linear-gradient(180deg, rgba(6, 7, 13, 0.4), var(--bg-deep));
+}
+
 /* ===== Theme switcher（配色切换） ===== */
 .theme-switcher {
   position: relative;
@@ -4946,6 +5139,10 @@ html.theme-abyss body .footer {
 
 .theme-menu .sw-abyss {
   background: linear-gradient(135deg, #ff3b57 0%, #7a1a2b 52%, #4d5bff 100%);
+}
+
+.theme-menu .sw-wedding {
+  background: linear-gradient(135deg, #fff8ef 0%, #d8b58c 48%, #6c1f3d 100%);
 }
 
 /* ===== 展览厅（二创投稿展厅） ===== */
@@ -5487,6 +5684,9 @@ html.theme-abyss body .footer {
     border-left: none;
     border-bottom: 1px solid var(--line-soft);
   }
+  .event-card--spotlight .event-card-media {
+    min-height: 0;
+  }
   .blend-wrap {
     grid-template-columns: 1fr;
   }
@@ -5615,6 +5815,9 @@ html.theme-abyss body .footer {
   }
   .exhibit-rows > div {
     grid-template-columns: 52px 1fr;
+  }
+  .event-card--spotlight .event-card-media {
+    aspect-ratio: 4 / 3;
   }
   .section {
     padding: 64px var(--gutter);
@@ -5847,6 +6050,10 @@ html.theme-abyss body .footer {
   font-size: 9.5px;
   letter-spacing: 0.24em;
   color: var(--ink-3);
+}
+
+.interlude--anniversary .interlude-quote {
+  font-size: clamp(20px, 2.8vw, 38px);
 }
 
 @media (max-width: 760px) {

@@ -3,24 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a0407" />
-    <!-- 配色方案（赤墨 / 象牙 / 深渊）在 <head> 落地，避免首屏闪色
-         默认值需与 scripts.js 里的 DEFAULT_THEME 保持一致；当前默认赤墨，活动期可改用 abyss -->
+    <meta name="theme-color" content="#06070d" />
+    <!-- 配色方案（白首 / 赤墨 / 象牙 / 深渊）在 <head> 落地，避免首屏闪色
+         默认值需与 scripts.js 里的 DEFAULT_THEME 保持一致；三周年活动期默认「白首」 -->
     <script>
       (function () {
         try {
-          var t = localStorage.getItem("sylus-theme") || "scarlet";
+          var t = localStorage.getItem("sylus-theme") || "wedding";
           if (t === "cyber") t = "abyss"; // 旧版「赛博」配色迁移到「深渊」
           var el = document.documentElement;
           if (t === "ivory") el.className = "theme-ivory";
           else if (t === "abyss") el.className = "theme-abyss";
+          else if (t === "wedding") el.className = "theme-wedding";
           else el.className = "theme-scarlet";
         } catch (e) {
-          document.documentElement.className = "theme-scarlet";
+          document.documentElement.className = "theme-wedding";
         }
       })();
     </script>
-    <title>N109区 · 彻 | 秦彻个人资料站 · 「寂夜花述」累计签到免费领</title>
+    <title>N109区 · 彻 | 秦彻个人资料站 · 三周年「白首共此约」12.29</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -45,18 +46,18 @@
 
     <meta
       name="description"
-      content="秦彻 · Sylus 个人资料站 | 2026.12「心动挚礼」累计签到开启，签到7日免费领取五星思念「寂夜花述」。最新活动速报、卡面图鉴、角色故事、2027 上半年排期预测。同人创作，为爱发电。"
+      content="秦彻 · Sylus 个人资料站 | 三周年版本「白首共此约」12.29 开启，12.23 19:30 沉浸式大喜直播；新一期密约秦彻四星思念「慢煮余冬」同步上线。活动速报、卡面图鉴、角色故事、排期预测。同人创作，为爱发电。"
     />
     <meta
       name="keywords"
-      content="秦彻,Sylus,恋与深空,Love and Deepspace,寂夜花述,心动挚礼,累计签到,免费五星,2027排期,排期预测,乙女,同人,卡面图鉴,N109区,暗点"
+      content="秦彻,Sylus,恋与深空,Love and Deepspace,白首共此约,三周年,慢煮余冬,密约,寂夜花述,免费五星,排期预测,乙女,同人,卡面图鉴,N109区,暗点"
     />
-    <meta property="og:title" content="N109区 · 彻 | 秦彻个人资料站 · 2026.12 「寂夜花述」累计签到" />
+    <meta property="og:title" content="N109区 · 彻 | 秦彻个人资料站 · 三周年「白首共此约」" />
     <meta
       property="og:description"
-      content="秦彻同人资料站 — 寂夜花述 · 心动挚礼累计签到 · 卡面图鉴 · 2027 上半年排期预测"
+      content="秦彻同人资料站 — 三周年版本「白首共此约」· 12.23 沉浸式大喜直播 · 密约「慢煮余冬」"
     />
-    <meta property="og:image" content="images/event_jingye_kv.png" />
+    <meta property="og:image" content="images/event_anniv_kv.jpg" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_CN" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
@@ -221,7 +222,7 @@
       ></div>
       <div
         class="global-bg-slide"
-        style="background-image: url(&quot;images/event_jingye_card.png&quot;)"
+        style="background-image: url(&quot;images/event_anniv_kv.jpg&quot;)"
       ></div>
       <div
         class="global-bg-slide"
@@ -234,7 +235,7 @@
     <nav class="nav" id="nav">
       <div class="nav-preheat" id="preheatBar">
         <span class="pulse-dot"></span>
-        <span>12.18 05:00 起 ｜ 「心动挚礼」累计签到开启 ｜ 签到 7 日免费领五星「秦彻·寂夜花述」</span>
+        <span>12.23 19:30 三周年直播 ｜ 12.29「白首共此约」上线 ｜ 新密约「慢煮余冬」开启</span>
         <button class="preheat-close" id="preheatClose" title="关闭" aria-label="关闭活动通知">✕</button>
       </div>
       <div class="nav-inner">
@@ -275,6 +276,7 @@
             </svg>
           </button>
           <div class="theme-menu" id="themeMenu" hidden role="menu" aria-label="配色方案">
+            <button type="button" data-set-theme="wedding" role="menuitem"><i class="sw sw-wedding"></i>白首 · 三周年</button>
             <button type="button" data-set-theme="scarlet" role="menuitem"><i class="sw sw-scarlet"></i>赤墨 · 日常</button>
             <button type="button" data-set-theme="ivory" role="menuitem"><i class="sw sw-ivory"></i>象牙 · 浅色</button>
             <button type="button" data-set-theme="abyss" role="menuitem"><i class="sw sw-abyss"></i>深渊 · 暗夜</button>
@@ -319,9 +321,9 @@
     </aside>
 
     <div class="nav-mobile" id="navMobile">
-      <a href="#event">最新活动 · 寂夜花述</a>
+      <a href="#event">最新活动 · 三周年 / 密约</a>
       <a href="#exhibit">展览厅 · 失落绿洲二创</a>
-      <a href="banner_jingye.html">活动专题页 · 寂夜花述</a>
+      <a href="banner_jingye.html">寂夜花述专题页（进行中）</a>
       <a href="#blend">酌光特调 · Shimmering Blend</a>
       <a href="#cards">卡面图鉴</a>
       <a href="#story">角色故事</a>
@@ -370,15 +372,15 @@
       <div class="hero-inner">
         <!-- 左：编辑式主标题 -->
         <div class="hero-content">
-          <div class="hero-eyebrow">N109 档案站 <b>·</b> 2026.12 更新</div>
+          <div class="hero-eyebrow">N109 档案站 <b>·</b> 三周年限定</div>
           <h1 class="hero-title">
             秦彻
             <span class="hero-title-latin">Sylus</span>
           </h1>
-          <p class="hero-subtitle">危险又迷人的统治者 · 暗点首领</p>
+          <p class="hero-subtitle">三周年版本「白首共此约」· 12.29</p>
           <p class="hero-quote">
-            不怕？那让我想想<br />
-            从哪儿开始吃，嘴巴还是鼻子……
+            宇宙的每一次重启，<br />
+            都是爱奔赴而来的序章。
           </p>
           <div class="hero-line">
             <div class="hero-line-diamond"></div>
@@ -390,34 +392,35 @@
             <div class="hero-line-diamond"></div>
           </div>
           <div class="hero-actions">
-            <a href="#event" class="btn-primary">最新活动速报</a>
-            <a href="banner_jingye.html" class="btn-ghost">寂夜花述专题页</a>
+            <a href="#event" class="btn-primary">三周年活动速报</a>
+            <a href="#event" class="btn-ghost">密约 · 慢煮余冬</a>
           </div>
           <div class="hero-stats">
-            <div class="hero-stat"><b>67</b><span>思念卡面</span></div>
+            <div class="hero-stat"><b>68</b><span>思念卡面</span></div>
             <div class="hero-stat"><b>33</b><span>五星思念</span></div>
             <div class="hero-stat"><b>04.18</b><span>生日</span></div>
             <div class="hero-stat"><b>N109</b><span>暗点辖区</span></div>
+            <div class="hero-stat"><b>12.29</b><span>三周年</span></div>
           </div>
         </div>
 
         <!-- 右：思念卡扇 -->
         <div class="hero-deck">
           <figure class="hero-deck-card c1">
-            <img src="images/event_jingye_kv.png" alt="秦彻 · 寂夜花述 活动主视觉" loading="lazy" />
-            <figcaption>五星思念<em>寂夜花述</em></figcaption>
+            <img src="images/event_anniv_castle.jpg" alt="秦彻 · 白首共此约 古堡誓约" loading="lazy" />
+            <figcaption>三周年视觉<em>白首共此约</em></figcaption>
           </figure>
           <figure class="hero-deck-card c2">
-            <img src="images/event_jingye_poster.png" alt="秦彻 · 寂夜花述 活动长图" />
-            <figcaption>12.18 累计签到<em>心动挚礼</em></figcaption>
+            <img src="images/event_anniv_kv.jpg" alt="秦彻 · 白首共此约 主视觉" />
+            <figcaption>12.29 正式上线<em>白首共此约</em></figcaption>
           </figure>
           <figure class="hero-deck-card c3">
-            <img src="images/event_jingye_card.png" alt="秦彻 · 寂夜花述 卡面" loading="lazy" />
-            <figcaption>暗点首领<em>秦彻</em></figcaption>
+            <img src="images/event_anniv_vow.jpg" alt="秦彻 · 白首共此约 誓言之翼" loading="lazy" />
+            <figcaption>全球大婚<em>举世同囍</em></figcaption>
           </figure>
           <div class="hero-deck-badge">
-            <b>12/18</b>
-            <span>签到免费领</span>
+            <b>12/29</b>
+            <span>三周年版本</span>
           </div>
         </div>
       </div>
@@ -426,31 +429,31 @@
       <div class="hero-ticker">
         <div class="hero-ticker-label">Latest</div>
         <div class="hero-ticker-track">
-          <span><b>12.18</b> 「心动挚礼」累计签到开启 — 累计签到 7 日免费领取五星思念「秦彻·寂夜花述」</span>
-          <span><b>PV</b> 「秦彻·寂夜花述」PV 展示已公开，欢迎前往官方主页查看</span>
-          <span><b>加码</b> 累计签到 15 日领取钻石×2000、极空许愿券×10、快乐巧克力×5000、体力×2000</span>
-          <span><b>商店</b> 活动结束后首次版本更新永久上架「许愿商店」，使用「时光星尘」兑换</span>
-          <span><b>12.18</b> 「心动挚礼」累计签到开启 — 累计签到 7 日免费领取五星思念「秦彻·寂夜花述」</span>
-          <span><b>PV</b> 「秦彻·寂夜花述」PV 展示已公开，欢迎前往官方主页查看</span>
-          <span><b>加码</b> 累计签到 15 日领取钻石×2000、极空许愿券×10、快乐巧克力×5000、体力×2000</span>
-          <span><b>商店</b> 活动结束后首次版本更新永久上架「许愿商店」，使用「时光星尘」兑换</span>
+          <span><b>12.23</b> 19:30 三周年·沉浸式大喜直播「白首共此约」— 官方小红书直播间</span>
+          <span><b>12.29</b> 三周年版本「白首共此约」正式上线 — 全球大婚，举世同囍</span>
+          <span><b>密约</b> 12.29 更新后「秦彻·慢煮余冬」上线 — 2027.02.25 04:59 截止</span>
+          <span><b>进行中</b> 寂夜花述累计签到 7 日免费领五星 — 2027.01.02 04:59 截止</span>
+          <span><b>12.23</b> 19:30 三周年·沉浸式大喜直播「白首共此约」— 官方小红书直播间</span>
+          <span><b>12.29</b> 三周年版本「白首共此约」正式上线 — 全球大婚，举世同囍</span>
+          <span><b>密约</b> 12.29 更新后「秦彻·慢煮余冬」上线 — 2027.02.25 04:59 截止</span>
+          <span><b>进行中</b> 寂夜花述累计签到 7 日免费领五星 — 2027.01.02 04:59 截止</span>
         </div>
       </div>
 
       <div class="hero-bottom-fade"></div>
     </section>
 
-    <!-- ===== 活动章节（寂夜花述） ===== -->
-    <section class="interlude interlude--jingye" aria-label="寂夜花述">
+    <!-- ===== 三周年章节 ===== -->
+    <section class="interlude interlude--anniversary" aria-label="三周年 白首共此约">
       <div
         class="interlude-bg"
-        style="background-image: url(&quot;images/event_jingye_card.png&quot;)"
+        style="background-image: url(&quot;images/event_anniv_vow.jpg&quot;)"
         aria-hidden="true"
       ></div>
       <div class="interlude-copy reveal">
-        <span class="interlude-kicker">Hushed Floral Tale · 寂夜花述</span>
-        <p class="interlude-quote">不怕？那让我想想从哪儿开始吃，<br />嘴巴还是鼻子……</p>
-        <span class="interlude-src">—— 秦彻 · 五星思念「寂夜花述」</span>
+        <span class="interlude-kicker">3rd Anniversary · 白首共此约</span>
+        <p class="interlude-quote">万千命运循着不同轨迹延伸——<br />宇宙的每一次重启，都是爱奔赴而来的序章。</p>
+        <span class="interlude-src">—— 恋与深空 三周年 · 12.29</span>
       </div>
     </section>
     <!-- ===== 展览厅入口条（二创投稿） ===== -->
@@ -487,15 +490,15 @@
     <!-- ===== 最新活动速报 Section ===== -->
     <!--
       维护提示：新活动上线时，按顺序更新以下几处即可
-      1) 本区块 #event 的两张活动卡（时间 / 文案 / 奖励）
-      2) #cards 卡片图鉴最前面两张 .card（data-release / data-story / data-image）
+      1) 本区块 #event 的三周年 / 密约活动卡（时间 / 文案 / 奖励）
+      2) #cards 卡片图鉴最前面 .card（data-release / data-story / data-image）
       3) #frontline 官方动态首条
-      4) #schedule 2026 年表格新增一行并标记 status-badge live
+      4) #schedule 2026—2027 年表格状态与日期
       5) 顶部 .nav-preheat 文案、#heroTicker 速报、scripts.js 中 dialogueMap 台词
     -->
     <section class="section event-section" id="event" data-bg="4">
       <div class="section-header reveal">
-        <h2 class="section-title">最新活动速报<em>New Events</em></h2>
+        <h2 class="section-title">三周年 · 活动速报<em>Anniversary Events</em></h2>
         <div class="section-divider">
           <div class="section-divider-line"></div>
           <svg class="section-divider-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -504,136 +507,149 @@
           <div class="section-divider-line"></div>
         </div>
         <p>
-          12 月 18 日上午 5:00，「心动挚礼」累计签到活动开启——累计签到 7 日即可免费领取全新五星思念「秦彻·寂夜花述」；
-          累计签到 15 日还可领取「钻石×2000、极空许愿券×10、快乐巧克力×5000、体力×2000」与丰厚培养道具奖励。
-          活动持续至 2027 年 1 月 2 日上午 4:59。
+          《恋与深空》三周年版本「白首共此约」12 月 29 日正式上线，12 月 23 日 19:30
+          三周年·沉浸式大喜直播将登陆官方小红书直播间。新一期「密约」同日开启，
+          秦彻限定四星思念「慢煮余冬」、多款饰品与专属称号套装等你获取。
+          寂夜花述累计签到仍在进行中，1 月 2 日 04:59 截止。
         </p>
       </div>
 
-      <!-- PV 公开 -->
-      <div class="event-rerun reveal">
-        <span class="event-rerun-tag">PV 公开</span>
-        <div class="event-rerun-body">
-          <b>秦彻 · 寂夜花述</b>
-          <em>「不怕？那让我想想从哪儿开始吃，嘴巴还是鼻子……」· PV 展示已公开，欢迎前往主页查看</em>
-        </div>
-        <span class="event-rerun-quote">12.18 签到开启</span>
-        <a
-          class="event-rerun-go"
-          href="https://deepspace.papegames.com/home"
-          target="_blank"
-          rel="noopener"
-          >查看 PV →</a
-        >
-      </div>
-
       <div class="event-grid">
-        <!-- ★ 寂夜花述（心动挚礼 · 累计签到免费五星） -->
-        <article class="event-card event-card--ruby reveal">
+        <!-- ★ 三周年版本（全宽主活动） -->
+        <article class="event-card event-card--ruby event-card--spotlight reveal">
           <div class="event-card-media">
-            <img src="images/event_jingye_card.png" alt="秦彻 · 寂夜花述 五星思念" loading="lazy" />
-            <div class="event-card-ribbon">心动挚礼 · 累计签到</div>
-            <div class="event-card-stars" aria-label="五星">★★★★★</div>
+            <img
+              src="images/event_anniv_kv.jpg"
+              alt="秦彻 · 三周年版本「白首共此约」主视觉"
+              loading="lazy"
+            />
+            <div class="event-card-ribbon">三周年版本 · 白首共此约</div>
+            <div class="event-card-stars" aria-hidden="true">03 · ANNIVERSARY</div>
           </div>
           <div class="event-card-body">
             <div class="event-card-eyebrow">
-              <span class="event-date">2026.12.18 05:00 — 2027.01.02 04:59</span>
-              <span class="event-chip">五星思念</span>
-              <span class="event-chip">累计签到</span>
-              <span class="event-chip">免费获取</span>
+              <span class="event-date">2026.12.29 正式上线</span>
+              <span class="event-chip">12.23 19:30 直播</span>
+              <span class="event-chip">全球大婚</span>
+              <span class="event-chip">举世同囍</span>
             </div>
             <h3 class="event-card-title">
-              秦彻 · 寂夜花述
-              <span>Hushed Floral Tale</span>
+              三周年版本「白首共此约」
+              <span>3rd Anniversary</span>
             </h3>
-            <blockquote class="event-quote">不怕？那让我想想从哪儿开始吃，嘴巴还是鼻子……</blockquote>
+            <blockquote class="event-quote">
+              万千命运循着不同轨迹延伸——<br />
+              宇宙的每一次重启，都是爱奔赴而来的序章。
+            </blockquote>
             <p class="event-card-desc">
-              活动期间累计签到 7 日，即可免费领取全新五星思念「秦彻·寂夜花述」和丰厚道具奖励；
-              累计签到 15 日，还能领取「钻石×2000、极空许愿券×10、快乐巧克力×5000、体力×2000」与丰厚培养道具奖励。
-            </p>
-
-            <div class="event-tabs" role="tablist">
-              <button class="event-tab active" data-evtab="day7">签到 7 日</button>
-              <button class="event-tab" data-evtab="day15">签到 15 日</button>
-              <button class="event-tab" data-evtab="shop">许愿商店</button>
-            </div>
-            <div class="event-panels">
-              <div class="event-panel active" data-evpanel="day7">
-                <ul class="event-list">
-                  <li>活动时间：<b>2026.12.18 05:00 — 2027.01.02 04:59</b>。</li>
-                  <li>累计签到 <b>7 日</b>，免费领取五星思念<b>「秦彻·寂夜花述」</b>及丰厚道具奖励。</li>
-                  <li>每天上线记得签到，累计满 7 日即可把五星思念收入囊中。</li>
-                </ul>
-              </div>
-              <div class="event-panel" data-evpanel="day15">
-                <ul class="event-list">
-                  <li>累计签到 <b>15 日</b>，领取<b>钻石×2000</b>、<b>极空许愿券×10</b>。</li>
-                  <li>同时获得<b>快乐巧克力×5000</b>、<b>体力×2000</b>与丰厚培养道具奖励。</li>
-                  <li>签到奖励与活动规则以游戏内活动页面为准。</li>
-                </ul>
-              </div>
-              <div class="event-panel" data-evpanel="shop">
-                <ul class="event-list">
-                  <li>活动结束后，<b>首次版本更新</b>时永久上架<b>「许愿商店」</b>。</li>
-                  <li>届时可使用<b>「时光星尘」</b>兑换「秦彻·寂夜花述」。</li>
-                  <li>「秦彻·寂夜花述」PV 展示已公开，欢迎前往官方主页查看。</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- ★ 活动专题页入口 -->
-        <article class="event-card event-card--gold reverse reveal">
-          <div class="event-card-media">
-            <img src="images/event_jingye_kv.png" alt="秦彻 · 寂夜花述 活动主视觉" loading="lazy" />
-            <div class="event-card-ribbon">活动专题页</div>
-          </div>
-          <div class="event-card-body">
-            <div class="event-card-eyebrow">
-              <span class="event-date">12.18 05:00 — 01.02 04:59</span>
-              <span class="event-chip">心动挚礼</span>
-              <span class="event-chip">累计签到</span>
-              <span class="event-chip">免费五星</span>
-            </div>
-            <h3 class="event-card-title">
-              寂夜花述
-              <span>Hushed Floral Tale</span>
-            </h3>
-            <blockquote class="event-quote">“不怕？那让我想想从哪儿开始吃，嘴巴还是鼻子……”</blockquote>
-            <p class="event-card-desc">
-              活动长图、签到奖励、许愿商店说明与完整视觉物料已整理进专题页。
-              「秦彻·寂夜花述」PV 展示已公开，欢迎前往主页查看！
+              12 月 23 日 19:30，三周年·沉浸式大喜直播「白首共此约」将在恋与深空官方小红书直播间开启；
+              12 月 29 日，三周年版本「白首共此约」正式上线。全球大婚，举世同囍。
             </p>
 
             <div class="reward-chips">
-              <span class="reward-chip"><i>★</i>五星思念「寂夜花述」</span>
-              <span class="reward-chip"><i>◆</i>钻石 ×2000</span>
-              <span class="reward-chip"><i>✦</i>极空许愿券 ×10</span>
-              <span class="reward-chip"><i>♡</i>快乐巧克力 ×5000</span>
-              <span class="reward-chip"><i>⚡</i>体力 ×2000</span>
+              <span class="reward-chip"><i>♛</i>秦彻 · 三周年视觉</span>
+              <span class="reward-chip"><i>◈</i>12.23 沉浸式大喜直播</span>
+              <span class="reward-chip"><i>♡</i>12.29 三周年版本</span>
             </div>
 
             <div class="hero-actions" style="margin-top: 22px">
-              <a href="banner_jingye.html" class="btn-primary">进入活动专题页</a>
+              <a
+                href="https://deepspace.papegames.com/home"
+                target="_blank"
+                rel="noopener"
+                class="btn-primary"
+                >前往官方主页</a
+              >
               <a href="#cards" class="btn-ghost">查看卡面图鉴</a>
             </div>
           </div>
         </article>
+
+        <!-- ★ 新一期密约 -->
+        <article class="event-card event-card--gold reverse reveal">
+          <div class="event-card-media">
+            <img
+              src="images/event_miyue_manzhuyudong.jpg"
+              alt="秦彻 · 慢煮余冬 密约限定四星思念"
+              loading="lazy"
+              style="object-position: 65% 32%"
+            />
+            <div class="event-card-ribbon">新一期密约 · 四星思念</div>
+            <div class="event-card-stars" aria-label="四星">★★★★</div>
+          </div>
+          <div class="event-card-body">
+            <div class="event-card-eyebrow">
+              <span class="event-date">2026.12.29 更新后 — 2027.02.25 04:59</span>
+              <span class="event-chip">密约</span>
+              <span class="event-chip">四星思念</span>
+              <span class="event-chip">秦彻</span>
+            </div>
+            <h3 class="event-card-title">
+              秦彻 · 慢煮余冬
+              <span>密约限定 · 四星思念</span>
+            </h3>
+            <p class="event-card-desc">
+              新一期「密约」活动开启——完成密约任务、提升密约等级，即可领取「极空许愿券×12」等奖励；
+              解锁特别密约后可自选领取限定四星思念「秦彻·慢煮余冬」，升级版特别密约还可获得限定帽子、多款饰品与专属称号套装。
+            </p>
+
+            <div class="event-tabs" role="tablist">
+              <button class="event-tab active" data-evtab="daily">日常密约</button>
+              <button class="event-tab" data-evtab="special">特别密约</button>
+              <button class="event-tab" data-evtab="upgrade">升级版特别密约</button>
+            </div>
+            <div class="event-panels">
+              <div class="event-panel active" data-evpanel="daily">
+                <ul class="event-list">
+                  <li>活动期间，完成密约任务，提升密约等级，即可免费领取<b>「极空许愿券×12」</b>等多种道具奖励。</li>
+                  <li>日常密约奖励与特别密约奖励可同时领取。</li>
+                </ul>
+              </div>
+              <div class="event-panel" data-evpanel="special">
+                <ul class="event-list">
+                  <li>解锁特别密约后，除日常密约奖励外，可自选领取限定四星思念<b>「秦彻·慢煮余冬」</b>。</li>
+                  <li>额外获得通用帽子<b>「塞外牧歌」</b>、<b>「深空许愿券×12」</b>等丰富道具奖励。</li>
+                </ul>
+              </div>
+              <div class="event-panel" data-evpanel="upgrade">
+                <ul class="event-list">
+                  <li>解锁升级版特别密约后，除特别密约奖励外，还可领取<b>「秦彻·慢煮余冬」</b>、通用帽子<b>「朗空长调」</b>及<b>「袤原往事」</b>。</li>
+                  <li>立即获得专属称号套装<b>「不惧风雪的听风者」</b>、<b>「极空许愿券×10」</b>。</li>
+                  <li>同时使密约等级立即提升 <b>20 级</b>。</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-top: 22px">
+              <a href="#cards" class="btn-primary">查看四星卡面</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- ★ 仍在进行 -->
+      <div class="event-rerun reveal">
+        <span class="event-rerun-tag">仍在进行</span>
+        <div class="event-rerun-body">
+          <b>秦彻 · 寂夜花述</b>
+          <em>累计签到 7 日免费领取五星 · 2027.01.02 04:59 截止 · 主题活动页已上线</em>
+        </div>
+        <span class="event-rerun-quote">签到 7 日免费领</span>
+        <a class="event-rerun-go" href="banner_jingye.html">进入专题 →</a>
       </div>
 
       <div class="event-notes reveal">
         <div class="event-note">
           <b>Timeline · 活动时间轴</b>
-          <p>12.18 05:00「心动挚礼」累计签到开启 → 累计签到 7 日免费领取五星思念「寂夜花述」 → 累计签到 15 日领取加码奖励 → 2027.01.02 04:59 活动结束。</p>
+          <p>12.23 19:30 三周年·沉浸式大喜直播 → 12.29 三周年版本「白首共此约」上线、新一期密约开启 → 2027.01.02 04:59 寂夜花述签到截止 → 2027.02.25 04:59 密约结束。</p>
         </div>
         <div class="event-note">
-          <b>Notice · 许愿商店</b>
-          <p>活动结束后的首次版本更新，「秦彻·寂夜花述」将永久上架「许愿商店」，使用「时光星尘」即可兑换。</p>
+          <b>Notice · 三周年版本</b>
+          <p>「恋与深空」三周年版本「白首共此约」12 月 29 日正式上线；密约各档位奖励与解锁规则以游戏内公告为准。</p>
         </div>
         <div class="event-note">
-          <b>Tips · 小狸花攻略</b>
-          <p>记得每天上线签到，累计满 7 日即可拿到五星；累计满 15 日还能拿满钻石、许愿券与培养道具。具体规则以游戏内活动页面为准。</p>
+          <b>Tips · 小狸花提醒</b>
+          <p>三周年·沉浸式大喜直播「白首共此约」于 12 月 23 日 19:30 在恋与深空官方小红书直播间开启，全球大婚，举世同囍。</p>
         </div>
       </div>
     </section>
@@ -857,6 +873,32 @@
         </button>
       </div>
       <div class="card-grid bento-mode" id="cardGrid">
+        <!-- Card: 慢煮余冬 (NEW) - 2026.12 新一期密约 四星思念 -->
+        <div
+          class="card reveal"
+          data-card-name="慢煮余冬"
+          data-release="2026.12"
+          data-rarity="4"
+          data-rerun="密约自选"
+          data-story="2026年12月29日更新后~2027年2月25日4:59新一期「密约」活动限定四星思念。解锁特别密约后，除日常密约奖励外，可自选领取限定四星思念「秦彻·慢煮余冬」，并额外获得通用帽子「塞外牧歌」、「深空许愿券×12」等丰富道具奖励；解锁升级版特别密约后，可领取「秦彻·慢煮余冬」、通用帽子「朗空长调」及「袤原往事」，立即获得专属称号套装「不惧风雪的听风者」、「极空许愿券×10」，同时使密约等级立即提升20级。活动期间完成密约任务、提升密约等级，可免费领取「极空许愿券×12」等多种道具奖励。"
+          data-image="images/event_miyue_manzhuyudong.jpg"
+        >
+          <div class="card-image-wrapper">
+            <img
+              src="images/event_miyue_manzhuyudong.jpg"
+              class="card-photo"
+              alt="慢煮余冬"
+              loading="lazy"
+            />
+            <div class="card-info">
+              <h3 class="card-name">慢煮余冬</h3>
+              <div class="card-meta">
+                <span class="card-date">2026.12</span>
+                <span class="card-tag">密约</span>
+              </div>
+            </div>
+          </div>
+        </div>
         <!-- Card: 寂夜花述 (NEW) - 2026.12 心动挚礼 累计签到 免费五星 -->
         <div
           class="card reveal"
@@ -3655,6 +3697,36 @@
         <div class="frontline-col frontline-col--official">
           <div class="frontline-col-title">📡 官方动态</div>
           <div class="frontline-item">
+            <div class="frontline-item-date">2026.12.29</div>
+            <div class="frontline-item-title">
+              👰 三周年版本「白首共此约」正式上线
+            </div>
+            <div class="frontline-item-desc">
+              万千命运循着不同轨迹延伸——宇宙的每一次重启，都是爱奔赴而来的序章。全球大婚，举世同囍。《恋与深空》三周年版本「白首共此约」12 月 29 日开启！
+            </div>
+            <span class="frontline-item-tag frontline-tag-official">三周年</span>
+          </div>
+          <div class="frontline-item">
+            <div class="frontline-item-date">2026.12.23 19:30</div>
+            <div class="frontline-item-title">
+              📺 三周年·沉浸式大喜直播「白首共此约」
+            </div>
+            <div class="frontline-item-desc">
+              《恋与深空》三周年·沉浸式大喜直播「白首共此约」即将开启！时间：2026 年 12 月 23 日 19:30；平台：恋与深空官方小红书直播间。全球大婚，举世同囍。
+            </div>
+            <span class="frontline-item-tag frontline-tag-official">直播</span>
+          </div>
+          <div class="frontline-item">
+            <div class="frontline-item-date">2026.12.29 更新后 — 2027.02.25 04:59</div>
+            <div class="frontline-item-title">
+              ❄️ 新一期密约 · 秦彻四星思念「慢煮余冬」
+            </div>
+            <div class="frontline-item-desc">
+              完成密约任务、提升密约等级，即可免费领取「极空许愿券×12」等多种道具奖励。解锁特别密约后可自选领取限定四星思念「秦彻·慢煮余冬」，并额外获得通用帽子「塞外牧歌」、「深空许愿券×12」等奖励；解锁升级版特别密约还可领取通用帽子「朗空长调」及「袤原往事」、专属称号套装「不惧风雪的听风者」、「极空许愿券×10」，并使密约等级立即提升 20 级。
+            </div>
+            <span class="frontline-item-tag frontline-tag-official">密约</span>
+          </div>
+          <div class="frontline-item">
             <div class="frontline-item-date">2026.12.18 05:00 — 2027.01.02 04:59</div>
             <div class="frontline-item-title">
               🌙「心动挚礼」累计签到 · 免费五星「秦彻·寂夜花述」
@@ -4179,41 +4251,34 @@
                 <td class="col-date">12.18 — 01.02</td>
                 <td class="col-type">累计签到（心动挚礼）</td>
                 <td class="col-name">寂夜花述（五星思念 · 累计签到 7 日免费领取）</td>
-                <td><span class="status-badge upcoming">即将开启</span></td>
+                <td><span class="status-badge live">进行中</span></td>
               </tr>
               <tr>
                 <td class="col-no">32</td>
-                <td class="col-date">12.14 — 12.17（其中一天）</td>
-                <td class="col-type">密约</td>
-                <td class="col-name">密约（打雪仗 · 救助猫）</td>
-                <td><span class="status-badge predicted">预测</span></td>
+                <td class="col-date">12.23 19:30</td>
+                <td class="col-type">三周年直播</td>
+                <td class="col-name">三周年·沉浸式大喜直播「白首共此约」</td>
+                <td><span class="status-badge upcoming">即将开启</span></td>
               </tr>
               <tr>
                 <td class="col-no">33</td>
-                <td class="col-date">12.17 — 12.30</td>
-                <td class="col-type">四男主混池复刻</td>
-                <td class="col-name">奔涌至昨夜尽头 · 潜入夜</td>
-                <td><span class="status-badge predicted">预测</span></td>
+                <td class="col-date">12.29</td>
+                <td class="col-type">三周年版本</td>
+                <td class="col-name">白首共此约</td>
+                <td><span class="status-badge upcoming">即将开启</span></td>
               </tr>
               <tr>
                 <td class="col-no">34</td>
-                <td class="col-date">12.23</td>
-                <td class="col-type">周年庆直播预告</td>
-                <td class="col-name">周年庆直播预告</td>
-                <td><span class="status-badge predicted">预测</span></td>
+                <td class="col-date">12.29 — 02.25</td>
+                <td class="col-type">密约 · 四星思念</td>
+                <td class="col-name">慢煮余冬（秦彻四星思念 · 密约自选）</td>
+                <td><span class="status-badge upcoming">即将开启</span></td>
               </tr>
               <tr>
                 <td class="col-no">35</td>
-                <td class="col-date">12.26</td>
-                <td class="col-type">周年庆直播</td>
-                <td class="col-name">古婚混池 PV 公开（全员束发）</td>
-                <td><span class="status-badge predicted">预测</span></td>
-              </tr>
-              <tr>
-                <td class="col-no">36</td>
-                <td class="col-date">12.31 — 01.20</td>
-                <td class="col-type">周年庆古婚混池</td>
-                <td class="col-name">古婚混池（全员束发）</td>
+                <td class="col-date">12.17 — 12.30</td>
+                <td class="col-type">四男主混池复刻</td>
+                <td class="col-name">奔涌至昨夜尽头 · 潜入夜</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
             </tbody>
@@ -4235,42 +4300,42 @@
             </thead>
             <tbody>
               <tr>
-                <td class="col-no">37</td>
+                <td class="col-no">36</td>
                 <td class="col-date">01.21 起</td>
                 <td class="col-type">单人限定池</td>
                 <td class="col-name">改装吉普车</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">38</td>
+                <td class="col-no">37</td>
                 <td class="col-date">02.04 起</td>
                 <td class="col-type">情人节混池</td>
                 <td class="col-name">事后清晨</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">39</td>
+                <td class="col-no">38</td>
                 <td class="col-date">04.10 起</td>
                 <td class="col-type">生日卡池</td>
                 <td class="col-name">秦彻生日卡池</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">40</td>
+                <td class="col-no">39</td>
                 <td class="col-date">04.27 起</td>
                 <td class="col-type">春日混池（微恐向）</td>
                 <td class="col-name">鳞片（秦彻）</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">41</td>
+                <td class="col-no">40</td>
                 <td class="col-date">05 月</td>
                 <td class="col-type">单人日卡池</td>
                 <td class="col-name">堕天使大羽翼</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">42</td>
+                <td class="col-no">41</td>
                 <td class="col-date">06 月底</td>
                 <td class="col-type">混池</td>
                 <td class="col-name">秘密花园 · 少年体</td>
@@ -4291,14 +4356,14 @@
           为按排期规律或网传信息整理的预测（档期与主题仅供参考）。
         </p>
         <p style="margin-top: 10px">
-          本期重点：12 月 18 日上午 5:00 起「心动挚礼」累计签到开启，累计签到 7 日免费领取五星思念「秦彻·寂夜花述」，
-          累计签到 15 日还可领取「钻石×2000、极空许愿券×10、快乐巧克力×5000、体力×2000」与丰厚培养道具奖励；
-          活动结束后的首次版本更新，该思念将永久上架「许愿商店」。
+          本期重点：12 月 23 日 19:30 三周年·沉浸式大喜直播「白首共此约」开启；
+          12 月 29 日三周年版本「白首共此约」正式上线，新一期「密约」同步开启，秦彻四星思念「慢煮余冬」开放获取，
+          密约活动持续至 2027 年 2 月 25 日 04:59。寂夜花述累计签到进行中，2027 年 1 月 2 日 04:59 截止。
         </p>
         <p style="margin-top: 10px">
-          2026 年 12 月与 2027 年上半年新增预测根据网传排期整理，仅整理秦彻相关；
-          含秦彻的混池与周年庆按整体记录，不列其他男主单独档期。以上均为非官方预测，
-          具体日期、主题与形式请以游戏内公告为准。更新于 2026 年 12 月 15 日。
+          三周年直播、版本与密约为已官宣信息；其余 2026 年 12 月新增预测与 2027 年上半年排期来自网传整理，
+          仅整理秦彻相关，含秦彻的混池按整体记录，不列其他男主单独档期。非官方预测的具体日期、主题与形式请以游戏内公告为准。
+          更新于 2026 年 12 月 18 日。
         </p>
       </div>
     </section>
@@ -4987,7 +5052,7 @@
           <path d="M12 6L12 20" stroke-width="1" opacity="0.5" />
         </svg>
         <p class="footer-meta">
-          N109 ARCHIVE · SITE VERSION 2026.12 「寂夜花述」心动挚礼 · LAST UPDATE 2026.12.15
+          N109 ARCHIVE · SITE VERSION 2026.12.18 三周年「白首共此约」 · LAST UPDATE 2026.12.18
         </p>
       </div>
       <div class="footer-bottom-line"></div>
@@ -5020,9 +5085,12 @@
         }
         draw(ctx){
           ctx.beginPath(); ctx.arc(this.x,this.y,this.s,0,Math.PI*2);
-          ctx.fillStyle = document.body.classList.contains('light-mode')
-            ? `rgba(212,32,39,${this.o*0.7})`
-            : `rgba(212,32,39,${this.o})`;
+          const wedding = document.documentElement.classList.contains('theme-wedding');
+          ctx.fillStyle = wedding
+            ? `rgba(239,223,198,${this.o})`
+            : document.body.classList.contains('light-mode')
+              ? `rgba(212,32,39,${this.o*0.7})`
+              : `rgba(212,32,39,${this.o})`;
           ctx.fill();
         }
       }
@@ -5036,9 +5104,12 @@
             if(dist<90){
               let alpha=(1-dist/90)*0.06;
               ctx.beginPath(); ctx.moveTo(particles[i].x,particles[i].y); ctx.lineTo(particles[j].x,particles[j].y);
-              ctx.strokeStyle = document.body.classList.contains('light-mode')
-                ? `rgba(212,32,39,${alpha*0.6})`
-                : `rgba(212,32,39,${alpha})`;
+              const wedding = document.documentElement.classList.contains('theme-wedding');
+              ctx.strokeStyle = wedding
+                ? `rgba(227,173,191,${alpha})`
+                : document.body.classList.contains('light-mode')
+                  ? `rgba(212,32,39,${alpha*0.6})`
+                  : `rgba(212,32,39,${alpha})`;
               ctx.lineWidth=0.5; ctx.stroke();
             }
           }

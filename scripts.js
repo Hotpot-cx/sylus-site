@@ -575,18 +575,18 @@ if (mascot) {
 }
 
 const dialogueMap = {
-  home: "嘎！欢迎来到 N109 区！12.18「心动挚礼」累计签到开启，五星「寂夜花述」签到 7 日免费领！",
-  event: "嘎嘎！签到 7 日免费领五星「寂夜花述」，签到 15 日还有钻石、许愿券和快乐巧克力！",
+  home: "嘎！欢迎来到 N109 区！12.23 三周年大喜直播，12.29「白首共此约」正式上线！",
+  event: "嘎嘎！三周年版本和密约一起更新，秦彻四星「慢煮余冬」也来了！",
   blend: "嘎？！这杯「酌光特调」闻着就上头……深红石榴、曼陀罗、肉桂，还有一点首领天赋！",
-  cards: "嘎嘎！这里收录了老大从上线到现在的所有卡面！新的「寂夜花述」也太会了！",
+  cards: "嘎嘎！这里收录了老大从上线到现在的所有卡面！新的「慢煮余冬」和猫猫都太可爱了！",
   story: "嘎嘎！这是秦彻老大的故事！暗点首领可不是好惹的！",
   stories: "嘎！这些剧情每一段我都见证了，那天的风很大……",
   birthday: "嘎嘎！！老大的生日派对！蛋糕分我一块！",
   mephisto: "嘎？！这页写的不就是我吗！等等……还有那两个小鬼？！",
   fanart: "嘎嘎！有人在画老大！让我看看帅不帅！",
-  schedule: "嘎嘎！12.18 起累计签到领五星「寂夜花述」，2027 上半年预测也排好啦，本鸦把历法背熟了！",
+  schedule: "嘎嘎！三周年 12.29 上线，密约开到 02.25，本鸦把历法背熟了！",
   diy: "嘎！拼豆、吧唧、痛包……小狸花们动起手来，本鸦给你们加油！",
-  frontline: "嘎！前线速报！「寂夜花述」PV 公开了——那句台词，本鸦听得羽毛都竖起来了！",
+  frontline: "嘎！前线速报！三周年直播 12.23 19:30，老大要结婚了？本鸦激动得羽毛乱飞！",
   discuss: "嘎！在聊什么？让本鸦也听听！",
 };
 let lastSection = "";
@@ -621,18 +621,18 @@ if (mascot) {
   showSpeech(dialogueMap.home);
 }
 
-// ===== Theme Switcher（赤墨 / 象牙 / 深渊）=====
+// ===== Theme Switcher（白首 / 赤墨 / 象牙 / 深渊）=====
 (function () {
   const THEME_KEY = "sylus-theme";
-  const DEFAULT_THEME = "scarlet"; // 当前默认赤墨（新活动主视觉配色）；活动期可改用 "abyss"
-  const VALID = ["scarlet", "ivory", "abyss"];
+  const DEFAULT_THEME = "wedding"; // 三周年活动期默认「白首」；活动结束后可改回 "scarlet"
+  const VALID = ["wedding", "scarlet", "ivory", "abyss"];
   const btn = document.getElementById("themeBtn");
   const menu = document.getElementById("themeMenu");
   const switcher = document.getElementById("themeSwitcher");
 
   function current() {
     const cls = document.documentElement.className;
-    const m = cls.match(/theme-(scarlet|ivory|abyss)/);
+    const m = cls.match(/theme-(wedding|scarlet|ivory|abyss)/);
     return m ? m[1] : DEFAULT_THEME;
   }
 
