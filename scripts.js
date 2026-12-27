@@ -518,6 +518,28 @@ document.querySelectorAll(".event-card").forEach((card) => {
   });
 });
 
+// ===== Trousseau gallery filter =====
+(function () {
+  const buttons = Array.from(document.querySelectorAll("[data-trousseau-filter]"));
+  const cards = Array.from(document.querySelectorAll(".trousseau-card"));
+  if (!buttons.length || !cards.length) return;
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.trousseauFilter;
+      buttons.forEach((b) => {
+        const active = b === button;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      cards.forEach((card) => {
+        const show = filter === "all" || card.dataset.category === filter;
+        card.classList.toggle("is-hidden", !show);
+      });
+    });
+  });
+})();
+
 // ===== Mascot & Dialogue =====
 const mascot = document.getElementById("mascot");
 const mascotSpeech = document.getElementById("mascotSpeech");
@@ -575,18 +597,20 @@ if (mascot) {
 }
 
 const dialogueMap = {
-  home: "嘎！欢迎来到 N109 区！12.23 三周年大喜直播，12.29「白首共此约」正式上线！",
-  event: "嘎嘎！三周年版本和密约一起更新，秦彻四星「慢煮余冬」也来了！",
+  home: "嘎！欢迎来到 N109 区！12.29 大婚卡池「白首共此约」，秦彻五星互动思念「玉盏结双璧」限时上架！",
+  event: "嘎嘎！五张限定任选3张，大婚预售还开了！秦彻大婚卡「玉盏结双璧」冲！",
   blend: "嘎？！这杯「酌光特调」闻着就上头……深红石榴、曼陀罗、肉桂，还有一点首领天赋！",
-  cards: "嘎嘎！这里收录了老大从上线到现在的所有卡面！新的「慢煮余冬」和猫猫都太可爱了！",
+  journal: "嘎！这本大婚手账，本鸦也想盖个印！",
+  trousseau: "嘎！红男绿女，金线为聘！老大和我的大婚吉服都挂在这面衣橱里啦！",
+  cards: "嘎嘎！这里收录了老大从上线到现在的所有卡面！新的大婚卡「玉盏结双璧」也太好看了！",
   story: "嘎嘎！这是秦彻老大的故事！暗点首领可不是好惹的！",
   stories: "嘎！这些剧情每一段我都见证了，那天的风很大……",
   birthday: "嘎嘎！！老大的生日派对！蛋糕分我一块！",
   mephisto: "嘎？！这页写的不就是我吗！等等……还有那两个小鬼？！",
   fanart: "嘎嘎！有人在画老大！让我看看帅不帅！",
-  schedule: "嘎嘎！三周年 12.29 上线，密约开到 02.25，本鸦把历法背熟了！",
+  schedule: "嘎嘎！大婚卡池 12.29 开、01.21 结束，密约开到 02.25，本鸦把历法背熟了！",
   diy: "嘎！拼豆、吧唧、痛包……小狸花们动起手来，本鸦给你们加油！",
-  frontline: "嘎！前线速报！三周年直播 12.23 19:30，老大要结婚了？本鸦激动得羽毛乱飞！",
+  frontline: "嘎！前线速报！老大要穿大婚吉服了？本鸦激动得羽毛乱飞！",
   discuss: "嘎！在聊什么？让本鸦也听听！",
 };
 let lastSection = "";
@@ -621,10 +645,10 @@ if (mascot) {
   showSpeech(dialogueMap.home);
 }
 
-// ===== Theme Switcher（白首 / 赤墨 / 象牙 / 深渊）=====
+// ===== Theme Switcher（红绿 / 赤墨 / 象牙 / 深渊）=====
 (function () {
   const THEME_KEY = "sylus-theme";
-  const DEFAULT_THEME = "wedding"; // 三周年活动期默认「白首」；活动结束后可改回 "scarlet"
+  const DEFAULT_THEME = "wedding"; // 大婚活动期默认「红绿」；活动结束后可改回 "scarlet"
   const VALID = ["wedding", "scarlet", "ivory", "abyss"];
   const btn = document.getElementById("themeBtn");
   const menu = document.getElementById("themeMenu");

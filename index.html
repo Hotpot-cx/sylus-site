@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#06070d" />
-    <!-- 配色方案（白首 / 赤墨 / 象牙 / 深渊）在 <head> 落地，避免首屏闪色
-         默认值需与 scripts.js 里的 DEFAULT_THEME 保持一致；三周年活动期默认「白首」 -->
+    <meta name="theme-color" content="#0b3d2a" />
+    <!-- 配色方案（红绿 / 赤墨 / 象牙 / 深渊）在 <head> 落地，避免首屏闪色
+         默认值需与 scripts.js 里的 DEFAULT_THEME 保持一致；大婚活动期默认「红绿」 -->
     <script>
       (function () {
         try {
@@ -21,7 +21,7 @@
         }
       })();
     </script>
-    <title>N109区 · 彻 | 秦彻个人资料站 · 三周年「白首共此约」12.29</title>
+    <title>N109区 · 彻 | 秦彻个人资料站 · 「玉盏结双璧」大婚卡</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -46,18 +46,18 @@
 
     <meta
       name="description"
-      content="秦彻 · Sylus 个人资料站 | 三周年版本「白首共此约」12.29 开启，12.23 19:30 沉浸式大喜直播；新一期密约秦彻四星思念「慢煮余冬」同步上线。活动速报、卡面图鉴、角色故事、排期预测。同人创作，为爱发电。"
+      content="秦彻 · Sylus 个人资料站 | 12.29 更新后—2027.01.21 04:59，三周年大婚卡池「白首共此约」限时上架，秦彻五星互动思念「玉盏结双璧」；预售进行中，五张限定五星任选3张。大婚吉服、双人衣橱、大婚手账、卡面图鉴、角色故事、排期预测。同人创作，为爱发电。"
     />
     <meta
       name="keywords"
-      content="秦彻,Sylus,恋与深空,Love and Deepspace,白首共此约,三周年,慢煮余冬,密约,寂夜花述,免费五星,排期预测,乙女,同人,卡面图鉴,N109区,暗点"
+      content="秦彻,Sylus,恋与深空,Love and Deepspace,白首共此约,玉盏结双璧,秦彻大婚卡,三周年,大婚吉服,红男绿女,古婚卡,慢煮余冬,密约,排期预测,乙女,同人,卡面图鉴,N109区,暗点"
     />
-    <meta property="og:title" content="N109区 · 彻 | 秦彻个人资料站 · 三周年「白首共此约」" />
+    <meta property="og:title" content="N109区 · 彻 | 秦彻个人资料站 · 大婚卡「玉盏结双璧」" />
     <meta
       property="og:description"
-      content="秦彻同人资料站 — 三周年版本「白首共此约」· 12.23 沉浸式大喜直播 · 密约「慢煮余冬」"
+      content="秦彻同人资料站 — 三周年大婚卡池「白首共此约」· 秦彻五星互动思念「玉盏结双璧」· 大婚吉服、双人衣橱、大婚手账"
     />
-    <meta property="og:image" content="images/event_anniv_kv.jpg" />
+    <meta property="og:image" content="images/event_wedding_yuzhan_card.jpg" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_CN" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
@@ -222,7 +222,7 @@
       ></div>
       <div
         class="global-bg-slide"
-        style="background-image: url(&quot;images/event_anniv_kv.jpg&quot;)"
+        style="background-image: url(&quot;images/event_wedding_chamber.jpg&quot;)"
       ></div>
       <div
         class="global-bg-slide"
@@ -235,7 +235,7 @@
     <nav class="nav" id="nav">
       <div class="nav-preheat" id="preheatBar">
         <span class="pulse-dot"></span>
-        <span>12.23 19:30 三周年直播 ｜ 12.29「白首共此约」上线 ｜ 新密约「慢煮余冬」开启</span>
+        <span>12.29 更新后「白首共此约」开启 ｜ 秦彻·玉盏结双璧 ｜ 大婚预售进行中</span>
         <button class="preheat-close" id="preheatClose" title="关闭" aria-label="关闭活动通知">✕</button>
       </div>
       <div class="nav-inner">
@@ -248,6 +248,8 @@
         </a>
         <ul class="nav-links">
           <li><a href="#event" class="is-new">最新活动</a></li>
+          <li><a href="#journal">大婚手账</a></li>
+          <li><a href="#trousseau">大婚吉服</a></li>
           <li><a href="#exhibit">展览厅</a></li>
           <li><a href="#blend">酌光特调</a></li>
           <li><a href="#cards">卡面图鉴</a></li>
@@ -276,7 +278,7 @@
             </svg>
           </button>
           <div class="theme-menu" id="themeMenu" hidden role="menu" aria-label="配色方案">
-            <button type="button" data-set-theme="wedding" role="menuitem"><i class="sw sw-wedding"></i>白首 · 三周年</button>
+            <button type="button" data-set-theme="wedding" role="menuitem"><i class="sw sw-wedding"></i>红绿 · 大婚</button>
             <button type="button" data-set-theme="scarlet" role="menuitem"><i class="sw sw-scarlet"></i>赤墨 · 日常</button>
             <button type="button" data-set-theme="ivory" role="menuitem"><i class="sw sw-ivory"></i>象牙 · 浅色</button>
             <button type="button" data-set-theme="abyss" role="menuitem"><i class="sw sw-abyss"></i>深渊 · 暗夜</button>
@@ -306,6 +308,8 @@
     <!-- ===== Chapter rail (desktop) ===== -->
     <aside class="sec-rail" id="secRail" aria-label="章节导航">
       <a href="#event"><i></i><span>最新活动</span></a>
+      <a href="#journal"><i></i><span>大婚手账</span></a>
+      <a href="#trousseau"><i></i><span>大婚吉服</span></a>
       <a href="#exhibit"><i></i><span>展览厅</span></a>
       <a href="#blend"><i></i><span>酌光特调</span></a>
       <a href="#cards"><i></i><span>卡面图鉴</span></a>
@@ -321,7 +325,9 @@
     </aside>
 
     <div class="nav-mobile" id="navMobile">
-      <a href="#event">最新活动 · 三周年 / 密约</a>
+      <a href="#event">最新活动 · 玉盏结双璧</a>
+      <a href="#journal">大婚手账 · 红绿喜帖</a>
+      <a href="#trousseau">大婚吉服 · 双人衣橱</a>
       <a href="#exhibit">展览厅 · 失落绿洲二创</a>
       <a href="banner_jingye.html">寂夜花述专题页（进行中）</a>
       <a href="#blend">酌光特调 · Shimmering Blend</a>
@@ -372,15 +378,15 @@
       <div class="hero-inner">
         <!-- 左：编辑式主标题 -->
         <div class="hero-content">
-          <div class="hero-eyebrow">N109 档案站 <b>·</b> 三周年限定</div>
+          <div class="hero-eyebrow">N109 档案站 <b>·</b> 大婚喜帖</div>
           <h1 class="hero-title">
             秦彻
             <span class="hero-title-latin">Sylus</span>
           </h1>
-          <p class="hero-subtitle">三周年版本「白首共此约」· 12.29</p>
+          <p class="hero-subtitle">白首共此约 · 玉盏结双璧</p>
           <p class="hero-quote">
-            宇宙的每一次重启，<br />
-            都是爱奔赴而来的序章。
+            待礼成，便是情彻此生，<br />
+            白首永固。
           </p>
           <div class="hero-line">
             <div class="hero-line-diamond"></div>
@@ -392,35 +398,36 @@
             <div class="hero-line-diamond"></div>
           </div>
           <div class="hero-actions">
-            <a href="#event" class="btn-primary">三周年活动速报</a>
-            <a href="#event" class="btn-ghost">密约 · 慢煮余冬</a>
+            <a href="#event" class="btn-primary">查看大婚卡池</a>
+            <a href="#trousseau" class="btn-ghost">查看大婚吉服</a>
+            <a href="#journal" class="btn-ghost">翻开大婚手账</a>
           </div>
           <div class="hero-stats">
-            <div class="hero-stat"><b>68</b><span>思念卡面</span></div>
-            <div class="hero-stat"><b>33</b><span>五星思念</span></div>
+            <div class="hero-stat"><b>69</b><span>思念卡面</span></div>
+            <div class="hero-stat"><b>34</b><span>五星思念</span></div>
             <div class="hero-stat"><b>04.18</b><span>生日</span></div>
             <div class="hero-stat"><b>N109</b><span>暗点辖区</span></div>
-            <div class="hero-stat"><b>12.29</b><span>三周年</span></div>
+            <div class="hero-stat"><b>12.29</b><span>大婚卡</span></div>
           </div>
         </div>
 
         <!-- 右：思念卡扇 -->
         <div class="hero-deck">
           <figure class="hero-deck-card c1">
-            <img src="images/event_anniv_castle.jpg" alt="秦彻 · 白首共此约 古堡誓约" loading="lazy" />
-            <figcaption>三周年视觉<em>白首共此约</em></figcaption>
+            <img src="images/event_wedding_pair_display.jpg" alt="秦彻与我 双人吉服 赴良辰 许平生" loading="lazy" />
+            <figcaption>双人吉服<em>赴良辰 × 许平生</em></figcaption>
           </figure>
           <figure class="hero-deck-card c2">
-            <img src="images/event_anniv_kv.jpg" alt="秦彻 · 白首共此约 主视觉" />
-            <figcaption>12.29 正式上线<em>白首共此约</em></figcaption>
+            <img src="images/event_wedding_yuzhan_card.jpg" alt="秦彻 · 玉盏结双璧 五星互动思念" />
+            <figcaption>12.29 限时上架<em>玉盏结双璧</em></figcaption>
           </figure>
           <figure class="hero-deck-card c3">
-            <img src="images/event_anniv_vow.jpg" alt="秦彻 · 白首共此约 誓言之翼" loading="lazy" />
-            <figcaption>全球大婚<em>举世同囍</em></figcaption>
+            <img src="images/event_wedding_groom.jpg" alt="秦彻 · 大婚吉服 新郎冠髻" loading="lazy" />
+            <figcaption>大婚吉服<em>新郎冠髻</em></figcaption>
           </figure>
           <div class="hero-deck-badge">
             <b>12/29</b>
-            <span>三周年版本</span>
+            <span>大婚卡池</span>
           </div>
         </div>
       </div>
@@ -429,33 +436,293 @@
       <div class="hero-ticker">
         <div class="hero-ticker-label">Latest</div>
         <div class="hero-ticker-track">
-          <span><b>12.23</b> 19:30 三周年·沉浸式大喜直播「白首共此约」— 官方小红书直播间</span>
-          <span><b>12.29</b> 三周年版本「白首共此约」正式上线 — 全球大婚，举世同囍</span>
-          <span><b>密约</b> 12.29 更新后「秦彻·慢煮余冬」上线 — 2027.02.25 04:59 截止</span>
-          <span><b>进行中</b> 寂夜花述累计签到 7 日免费领五星 — 2027.01.02 04:59 截止</span>
-          <span><b>12.23</b> 19:30 三周年·沉浸式大喜直播「白首共此约」— 官方小红书直播间</span>
-          <span><b>12.29</b> 三周年版本「白首共此约」正式上线 — 全球大婚，举世同囍</span>
-          <span><b>密约</b> 12.29 更新后「秦彻·慢煮余冬」上线 — 2027.02.25 04:59 截止</span>
-          <span><b>进行中</b> 寂夜花述累计签到 7 日免费领五星 — 2027.01.02 04:59 截止</span>
+          <span><b>12.29</b> 更新后—2027.01.21 04:59 · 白首共此约卡池「秦彻·玉盏结双璧」限时上架</span>
+          <span><b>预售</b> 12.26 05:00—12.29 更新前 · 最高返利 1100% · 低至 0.9 折</span>
+          <span><b>五选三</b> 五张限定五星任选 3 张 · 所选占五星获取几率 75%</span>
+          <span><b>吉服</b> 完成指定思念约会，免费获取全套“我”的大婚吉服</span>
+          <span><b>12.29</b> 更新后—2027.01.21 04:59 · 白首共此约卡池「秦彻·玉盏结双璧」限时上架</span>
+          <span><b>预售</b> 12.26 05:00—12.29 更新前 · 最高返利 1100% · 低至 0.9 折</span>
+          <span><b>五选三</b> 五张限定五星任选 3 张 · 所选占五星获取几率 75%</span>
+          <span><b>吉服</b> 完成指定思念约会，免费获取全套“我”的大婚吉服</span>
         </div>
       </div>
 
       <div class="hero-bottom-fade"></div>
     </section>
 
-    <!-- ===== 三周年章节 ===== -->
-    <section class="interlude interlude--anniversary" aria-label="三周年 白首共此约">
-      <div
-        class="interlude-bg"
-        style="background-image: url(&quot;images/event_anniv_vow.jpg&quot;)"
-        aria-hidden="true"
-      ></div>
-      <div class="interlude-copy reveal">
-        <span class="interlude-kicker">3rd Anniversary · 白首共此约</span>
-        <p class="interlude-quote">万千命运循着不同轨迹延伸——<br />宇宙的每一次重启，都是爱奔赴而来的序章。</p>
-        <span class="interlude-src">—— 恋与深空 三周年 · 12.29</span>
+    <!-- ===== 大婚手账（喜帖 / 手账跨页） ===== -->
+    <section class="section journal-section" id="journal" data-bg="4" aria-label="大婚手账">
+      <div class="section-header reveal">
+        <h2 class="section-title">大婚手账<em>Wedding Journal</em></h2>
+        <div class="section-divider">
+          <div class="section-divider-line"></div>
+          <svg class="section-divider-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2L15 8L21 6L18 12H6L3 6L9 8L12 2Z" />
+          </svg>
+          <div class="section-divider-line"></div>
+        </div>
+        <p>
+          一纸婚书，半生所愿。红烛、吉服、玉佩与誓言，都收进这本大婚手账里。
+          待礼成，便是情彻此生，白首永固。
+        </p>
+      </div>
+
+      <div class="journal-book reveal">
+        <article class="journal-page journal-page--left">
+          <span class="journal-watermark" aria-hidden="true">囍</span>
+          <div class="journal-head">
+            <span class="journal-seal" aria-hidden="true">囍</span>
+            <div>
+              <span class="journal-kicker">白首共此约 · 三周年</span>
+              <h3 class="journal-title">婚书</h3>
+              <p class="journal-name">肃王 · 秦彻</p>
+            </div>
+          </div>
+          <p class="journal-story">
+            三年游学归来，肃王举荐你一同辅佐幼帝。传闻他只手遮天，可你知他胸中经纬，也知道他是你走过瀚原山川时最牵挂的人。
+          </p>
+          <p class="journal-story">
+            初见时的玉佩拼成完美无缺的环，无论去到多远，他都是你愿意归来的心之栖处。
+          </p>
+          <blockquote class="journal-quote">“待礼成，便是情彻此生，白首永固。”</blockquote>
+          <p class="journal-sign">——你心我心，才是归途。</p>
+          <div class="journal-stamps" aria-hidden="true">
+            <span>良缘</span>
+            <span>天成</span>
+          </div>
+          <p class="journal-gown-note">
+            获取「白首共此约」系列思念，完成指定思念约会，即可免费获取全套“我”的大婚吉服。
+          </p>
+        </article>
+
+        <article class="journal-page journal-page--right">
+          <div class="journal-collage">
+            <figure class="journal-photo journal-photo--main">
+              <img
+                src="images/event_wedding_yuzhan_card.jpg"
+                alt="秦彻 · 玉盏结双璧 五星互动思念"
+                loading="lazy"
+              />
+              <figcaption>玉盏结双璧</figcaption>
+            </figure>
+            <figure class="journal-photo journal-photo--chamber">
+              <img
+                src="images/event_wedding_chamber.jpg"
+                alt="白首共此约 红烛喜堂"
+                loading="lazy"
+              />
+              <figcaption>红烛 · 囍</figcaption>
+            </figure>
+            <figure class="journal-photo journal-photo--jifu">
+              <img
+                src="images/event_wedding_jifu.jpg"
+                alt="秦彻与我 大婚吉服 白首之盟"
+                loading="lazy"
+              />
+              <figcaption>吉服·许平生</figcaption>
+            </figure>
+            <img
+              class="journal-chibi"
+              src="images/event_wedding_chibi.png"
+              alt="Q版肃王秦彻贴纸"
+              loading="lazy"
+            />
+            <span class="journal-handnote journal-handnote--b" aria-hidden="true">大婚吉服 · 已备</span>
+            <span class="journal-sticker" aria-hidden="true">喜</span>
+          </div>
+        </article>
       </div>
     </section>
+    <!-- ===== 大婚吉服（双人衣橱 / 全部图片归类） ===== -->
+    <section class="section trousseau-section" id="trousseau" data-bg="4" aria-label="大婚吉服图鉴">
+      <div class="section-header reveal">
+        <h2 class="section-title">大婚吉服<em>The Wedding Attire</em></h2>
+        <div class="section-divider">
+          <div class="section-divider-line"></div>
+          <svg class="section-divider-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2L15 8L21 6L18 12H6L3 6L9 8L12 2Z" />
+          </svg>
+          <div class="section-divider-line"></div>
+        </div>
+        <p>
+          红男绿女，金线为聘。秦彻的「赴良辰」、我的「许平生」，以及双人合卺、喜堂器物、
+          手账与古婚物料，都在这里按主题归类。点击图片可查看原图。
+        </p>
+      </div>
+
+      <div class="trousseau-feature reveal">
+        <figure class="trousseau-scroll trousseau-scroll--pair">
+          <div class="trousseau-scroll-media">
+            <a class="trousseau-open" href="images/event_wedding_pair_display.jpg" target="_blank" rel="noopener" aria-label="查看双人吉服原图">
+              <img
+                src="images/event_wedding_pair_display.jpg"
+                alt="秦彻与我 双人吉服 实体展示与对拜"
+                loading="lazy"
+              />
+            </a>
+          </div>
+          <figcaption>
+            <span class="trousseau-caption-kicker">双人吉服</span>
+            <b>白首之盟</b>
+          </figcaption>
+        </figure>
+        <figure class="trousseau-scroll trousseau-scroll--his">
+          <div class="trousseau-scroll-media">
+            <a class="trousseau-open" href="images/event_wedding_groom.jpg" target="_blank" rel="noopener" aria-label="查看秦彻吉服原图">
+              <img
+                src="images/event_wedding_groom.jpg"
+                alt="秦彻 大婚吉服 新郎冠髻"
+                loading="lazy"
+              />
+            </a>
+          </div>
+          <figcaption>
+            <span class="trousseau-caption-kicker">他的吉服</span>
+            <b>赴良辰</b>
+          </figcaption>
+        </figure>
+        <figure class="trousseau-scroll trousseau-scroll--hers">
+          <div class="trousseau-scroll-media">
+            <a class="trousseau-open" href="images/event_wedding_bride.jpg" target="_blank" rel="noopener" aria-label="查看我的吉服原图">
+              <img
+                src="images/event_wedding_bride.jpg"
+                alt="我 的大婚吉服 许平生"
+                loading="lazy"
+              />
+            </a>
+          </div>
+          <figcaption>
+            <span class="trousseau-caption-kicker">我的吉服</span>
+            <b>许平生</b>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="trousseau-filters reveal" role="group" aria-label="大婚吉服分类">
+        <button class="trousseau-filter active" type="button" data-trousseau-filter="all" aria-pressed="true">全部</button>
+        <button class="trousseau-filter" type="button" data-trousseau-filter="both" aria-pressed="false">双人吉服</button>
+        <button class="trousseau-filter" type="button" data-trousseau-filter="his" aria-pressed="false">他的吉服</button>
+        <button class="trousseau-filter" type="button" data-trousseau-filter="her" aria-pressed="false">我的吉服</button>
+        <button class="trousseau-filter" type="button" data-trousseau-filter="scene" aria-pressed="false">喜堂与器物</button>
+        <button class="trousseau-filter" type="button" data-trousseau-filter="refs" aria-pressed="false">手账与物料</button>
+      </div>
+
+      <div class="trousseau-grid" id="trousseauGrid">
+        <figure class="trousseau-card" data-category="both">
+          <a class="trousseau-open" href="images/event_wedding_jifu.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_jifu.jpg" alt="秦彻与我 双人吉服 对拜" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">双人吉服</span>
+          <b>白首之盟</b>
+          <small>红妆与青绿，对拜成礼。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="both">
+          <a class="trousseau-open" href="images/event_wedding_outfit_ref.png" target="_blank" rel="noopener">
+            <img src="images/event_wedding_outfit_ref.png" alt="秦彻与我 游戏内吉服展示" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">双人吉服</span>
+          <b>游戏内展示</b>
+          <small>参考图 · 吉服动态展示框。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="both">
+          <a class="trousseau-open" href="images/event_wedding_pair_display.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_pair_display.jpg" alt="秦彻与我 双人吉服 实体与对拜" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">双人吉服</span>
+          <b>赴良辰 × 许平生</b>
+          <small>实体吉服与双人对拜。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="his">
+          <a class="trousseau-open" href="images/event_wedding_groom.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_groom.jpg" alt="秦彻 他的大婚吉服" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">他的吉服</span>
+          <b>新郎吉服</b>
+          <small>秦彻 · 赴良辰。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="his">
+          <a class="trousseau-open" href="images/event_wedding_groom_back.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_groom_back.jpg" alt="秦彻 吉服背部细节 喜鹊登枝纹" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">他的吉服</span>
+          <b>喜鹊登枝纹</b>
+          <small>宋制纹样 · 背部吉纹。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="her">
+          <a class="trousseau-open" href="images/event_wedding_bride.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_bride.jpg" alt="我 的大婚吉服 许平生" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">我的吉服</span>
+          <b>新娘吉服</b>
+          <small>我 · 许平生。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="her">
+          <a class="trousseau-open" href="images/event_wedding_bride_detail.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_bride_detail.jpg" alt="我 的大婚吉服 红绿吉纹细节" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">我的吉服</span>
+          <b>吉纹成双</b>
+          <small>红绿吉服 · 纹样细节。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="her">
+          <a class="trousseau-open" href="images/event_wedding_bride_back.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_bride_back.jpg" alt="我 的大婚吉服 背饰与发冠" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">我的吉服</span>
+          <b>绿缘成对</b>
+          <small>我的吉服 · 背饰与发冠。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="scene">
+          <a class="trousseau-open" href="images/event_wedding_chamber.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_chamber.jpg" alt="白首共此约 红烛喜堂" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">喜堂与器物</span>
+          <b>红烛喜堂</b>
+          <small>白首共此约 · 场景。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="scene">
+          <a class="trousseau-open" href="images/event_wedding_scene.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_scene.jpg" alt="白首共此约 喜堂双景" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">喜堂与器物</span>
+          <b>喜堂双景</b>
+          <small>圆窗、花烛与新娘剪影。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="scene">
+          <a class="trousseau-open" href="images/event_wedding_hairpins.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_hairpins.jpg" alt="白首共此约 万事俱备 静待吉时" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">喜堂与器物</span>
+          <b>万事俱备</b>
+          <small>凤冠霞帔 · 静待吉时。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="refs">
+          <a class="trousseau-open" href="images/event_wedding_jici_poster.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_jici_poster.jpg" alt="秦彻 寄此身 古风物料" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">手账与物料</span>
+          <b>寄此身</b>
+          <small>古风物料 · 培养返利相关。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="refs">
+          <a class="trousseau-open" href="images/event_wedding_journal_ref.png" target="_blank" rel="noopener">
+            <img src="images/event_wedding_journal_ref.png" alt="古婚手账 排版参考" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">手账与物料</span>
+          <b>手账参考</b>
+          <small>婚书、贴纸与喜帖排版。</small>
+        </figure>
+        <figure class="trousseau-card" data-category="refs">
+          <a class="trousseau-open" href="images/event_wedding_yuzhan_card.jpg" target="_blank" rel="noopener">
+            <img src="images/event_wedding_yuzhan_card.jpg" alt="秦彻 玉盏结双璧 主视觉" loading="lazy" />
+          </a>
+          <span class="trousseau-card-tag">手账与物料</span>
+          <b>玉盏结双璧</b>
+          <small>五星互动思念 · 卡池主视觉。</small>
+        </figure>
+      </div>
+    </section>
+
     <!-- ===== 展览厅入口条（二创投稿） ===== -->
     <div class="exhibit-banner-wrap">
       <div class="exhibit-banner reveal">
@@ -490,15 +757,15 @@
     <!-- ===== 最新活动速报 Section ===== -->
     <!--
       维护提示：新活动上线时，按顺序更新以下几处即可
-      1) 本区块 #event 的三周年 / 密约活动卡（时间 / 文案 / 奖励）
+      1) 本区块 #event 的大婚卡池 / 密约活动卡（时间 / 文案 / 奖励）
       2) #cards 卡片图鉴最前面 .card（data-release / data-story / data-image）
-      3) #frontline 官方动态首条
+      3) #frontline 官方动态首条与 #journal 大婚手账
       4) #schedule 2026—2027 年表格状态与日期
       5) 顶部 .nav-preheat 文案、#heroTicker 速报、scripts.js 中 dialogueMap 台词
     -->
     <section class="section event-section" id="event" data-bg="4">
       <div class="section-header reveal">
-        <h2 class="section-title">三周年 · 活动速报<em>Anniversary Events</em></h2>
+        <h2 class="section-title">白首共此约 · 大婚卡池<em>Wedding Wishes</em></h2>
         <div class="section-divider">
           <div class="section-divider-line"></div>
           <svg class="section-divider-icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -507,59 +774,92 @@
           <div class="section-divider-line"></div>
         </div>
         <p>
-          《恋与深空》三周年版本「白首共此约」12 月 29 日正式上线，12 月 23 日 19:30
-          三周年·沉浸式大喜直播将登陆官方小红书直播间。新一期「密约」同日开启，
-          秦彻限定四星思念「慢煮余冬」、多款饰品与专属称号套装等你获取。
-          寂夜花述累计签到仍在进行中，1 月 2 日 04:59 截止。
+          12 月 29 日更新后—2027 年 1 月 21 日 04:59，秦彻五星互动思念「玉盏结双璧」限时上架。
+          本期五张限定五星任选 3 张，所选思念占五星获取几率 75%。大婚预售现已开启，低至 0.9 折；
+          新一期「密约」同日开启，寂夜花述累计签到仍在进行中。
         </p>
       </div>
 
+      <!-- ★ 大婚预售票根 -->
+      <div class="event-presale reveal">
+        <span class="event-presale-seal" aria-hidden="true">喜</span>
+        <div class="event-presale-copy">
+          <span class="event-presale-kicker">大婚预售 · 进行中</span>
+          <b class="event-presale-title">最高返利 1100%</b>
+          <span class="event-presale-note">2026.12.26 05:00 — 12.29 更新前 · 低至 0.9 折</span>
+        </div>
+        <span class="event-presale-aside">全新动态头饰 / 聊天气泡</span>
+      </div>
+
       <div class="event-grid">
-        <!-- ★ 三周年版本（全宽主活动） -->
-        <article class="event-card event-card--ruby event-card--spotlight reveal">
+        <!-- ★ 白首共此约 · 玉盏结双璧 -->
+        <article class="event-card event-card--ruby reveal">
           <div class="event-card-media">
             <img
-              src="images/event_anniv_kv.jpg"
-              alt="秦彻 · 三周年版本「白首共此约」主视觉"
+              src="images/event_wedding_yuzhan_card.jpg"
+              alt="秦彻 · 玉盏结双璧 白首共此约 五星互动思念"
               loading="lazy"
             />
-            <div class="event-card-ribbon">三周年版本 · 白首共此约</div>
-            <div class="event-card-stars" aria-hidden="true">03 · ANNIVERSARY</div>
+            <div class="event-card-ribbon">白首共此约 · 五星互动思念</div>
+            <div class="event-card-stars" aria-label="五星">★★★★★</div>
           </div>
           <div class="event-card-body">
             <div class="event-card-eyebrow">
-              <span class="event-date">2026.12.29 正式上线</span>
-              <span class="event-chip">12.23 19:30 直播</span>
-              <span class="event-chip">全球大婚</span>
-              <span class="event-chip">举世同囍</span>
+              <span class="event-date">2026.12.29 更新后 — 2027.01.21 04:59</span>
+              <span class="event-chip">五星互动思念</span>
+              <span class="event-chip">五选三</span>
+              <span class="event-chip">75%</span>
             </div>
             <h3 class="event-card-title">
-              三周年版本「白首共此约」
-              <span>3rd Anniversary</span>
+              秦彻 · 玉盏结双璧
+              <span>白首共此约 · 大婚卡</span>
             </h3>
-            <blockquote class="event-quote">
-              万千命运循着不同轨迹延伸——<br />
-              宇宙的每一次重启，都是爱奔赴而来的序章。
-            </blockquote>
+            <blockquote class="event-quote">“待礼成，便是情彻此生，白首永固。”</blockquote>
             <p class="event-card-desc">
-              12 月 23 日 19:30，三周年·沉浸式大喜直播「白首共此约」将在恋与深空官方小红书直播间开启；
-              12 月 29 日，三周年版本「白首共此约」正式上线。全球大婚，举世同囍。
+              三年游学归来，肃王举荐你一同辅佐幼帝。传闻他只手遮天，可你知他胸中经纬，也知道他是你走过瀚原山川时最牵挂的人。
+              初见时的玉佩拼成完美无缺的环，无论去到多远，他都是你愿意归来的心之栖处。
             </p>
 
-            <div class="reward-chips">
-              <span class="reward-chip"><i>♛</i>秦彻 · 三周年视觉</span>
-              <span class="reward-chip"><i>◈</i>12.23 沉浸式大喜直播</span>
-              <span class="reward-chip"><i>♡</i>12.29 三周年版本</span>
+            <div class="event-tabs" role="tablist">
+              <button class="event-tab active" data-evtab="pool">卡池机制</button>
+              <button class="event-tab" data-evtab="presale">预售礼包</button>
+              <button class="event-tab" data-evtab="pull">累计许愿</button>
+              <button class="event-tab" data-evtab="gift">吉服回馈</button>
+            </div>
+            <div class="event-panels">
+              <div class="event-panel active" data-evpanel="pool">
+                <ul class="event-list">
+                  <li>猎人可从本期<b>五张限定五星思念</b>中任选 <b>3 张</b>，所选思念占五星获取几率 <b>75%</b>。</li>
+                  <li>所选思念可随时更换；未选择的活动思念与其余常驻五星思念均分五星获取几率的 25%。</li>
+                  <li>活动结束后，五张活动五星思念暂无获取途径，不会进入常驻许愿「极空回响」。</li>
+                  <li>许愿池设有定向许愿、双重保底机制，详细说明以游戏内公告为准。</li>
+                </ul>
+              </div>
+              <div class="event-panel" data-evpanel="presale">
+                <ul class="event-list">
+                  <li>预售时间：<b>2026.12.26 05:00 — 12.29 更新前</b>。</li>
+                  <li>预售礼包低至 <b>0.9 折</b>，最高返利 <b>1100%</b>，助力猎人获取心仪思念。</li>
+                  <li>更有全新<b>动态头饰</b>、<b>聊天气泡</b>等你获取。</li>
+                </ul>
+              </div>
+              <div class="event-panel" data-evpanel="pull">
+                <ul class="event-list">
+                  <li>活动期间累计许愿达到指定次数，可额外领取通用胸饰<b>「喜良缘」</b>、<b>「深空许愿券·限时×20」</b>、秦彻<b>「大婚吉服」</b>、限定追加<b>「大婚吉服配套发型」</b>、自选<b>「当期活动五星思念」</b>等缤纷奖励。</li>
+                  <li>胸饰为本次更新后新推出的饰品类别，累抽奖励仅在本次活动许愿中生效。</li>
+                </ul>
+              </div>
+              <div class="event-panel" data-evpanel="gift">
+                <ul class="event-list">
+                  <li>完成活动思念的指定培养任务，可领取海量<b>思念升级材料</b>与<b>思念突破材料</b>。</li>
+                  <li>当期限定五星思念进阶达到 <b>1 阶</b>，可领取秦彻<b>「幻色款大婚吉服」</b>。</li>
+                  <li>获取「白首共此约」系列思念并完成指定思念约会，即可免费获取全套<b>“我”的大婚吉服</b>。</li>
+                </ul>
+              </div>
             </div>
 
             <div class="hero-actions" style="margin-top: 22px">
-              <a
-                href="https://deepspace.papegames.com/home"
-                target="_blank"
-                rel="noopener"
-                class="btn-primary"
-                >前往官方主页</a
-              >
+              <a href="#journal" class="btn-primary">翻开大婚手账</a>
+              <a href="#trousseau" class="btn-ghost">查看大婚吉服</a>
               <a href="#cards" class="btn-ghost">查看卡面图鉴</a>
             </div>
           </div>
@@ -641,15 +941,15 @@
       <div class="event-notes reveal">
         <div class="event-note">
           <b>Timeline · 活动时间轴</b>
-          <p>12.23 19:30 三周年·沉浸式大喜直播 → 12.29 三周年版本「白首共此约」上线、新一期密约开启 → 2027.01.02 04:59 寂夜花述签到截止 → 2027.02.25 04:59 密约结束。</p>
+          <p>12.26 05:00 大婚预售开启 → 12.29 更新后「白首共此约」卡池开启、新一期密约上线 → 2027.01.21 04:59 卡池结束 → 2027.02.25 04:59 密约结束；寂夜花述签到 2027.01.02 04:59 截止。</p>
         </div>
         <div class="event-note">
-          <b>Notice · 三周年版本</b>
-          <p>「恋与深空」三周年版本「白首共此约」12 月 29 日正式上线；密约各档位奖励与解锁规则以游戏内公告为准。</p>
+          <b>Notice · 卡池规则</b>
+          <p>五张限定五星任选 3 张，所选占五星获取几率 75%；所选可随时更换，未选择与其余常驻五星均分 25%。活动结束后暂无获取途径，不进入常驻许愿「极空回响」。</p>
         </div>
         <div class="event-note">
           <b>Tips · 小狸花提醒</b>
-          <p>三周年·沉浸式大喜直播「白首共此约」于 12 月 23 日 19:30 在恋与深空官方小红书直播间开启，全球大婚，举世同囍。</p>
+          <p>完成指定思念约会可免费领取全套“我”的大婚吉服；限定五星进阶 1 阶可领取幻色款大婚吉服。胸饰为本次新增饰品类别，累抽奖励仅本次活动生效。</p>
         </div>
       </div>
     </section>
@@ -873,6 +1173,32 @@
         </button>
       </div>
       <div class="card-grid bento-mode" id="cardGrid">
+        <!-- Card: 玉盏结双璧 (NEW) - 2026.12 白首共此约 五星互动思念 -->
+        <div
+          class="card reveal"
+          data-card-name="玉盏结双璧"
+          data-release="2026.12"
+          data-rarity="5"
+          data-rerun="活动限定 · 5选3"
+          data-story="2026年12月29日更新后~2027年1月21日4:59，三周年版本「白首共此约」五星互动思念「秦彻·玉盏结双璧」限时上架。三年游学归来，肃王举荐你一同辅佐幼帝。传闻他只手遮天，可你知他胸中经纬，也知道他是你走过瀚原山川时最牵挂的人。初见时的玉佩拼成完美无缺的环，无论去到多远，他都是你愿意归来的心之栖处。「待礼成，便是情彻此生，白首永固。」——你心我心，才是归途。本期五张限定五星思念任选3张，所选思念占五星获取几率75%；所选思念可随时更换。活动结束后五张活动五星思念暂无获取途径，不会进入常驻许愿「极空回响」。"
+          data-image="images/event_wedding_yuzhan_card.jpg"
+        >
+          <div class="card-image-wrapper">
+            <img
+              src="images/event_wedding_yuzhan_card.jpg"
+              class="card-photo"
+              alt="秦彻 · 玉盏结双璧"
+              loading="lazy"
+            />
+            <div class="card-info">
+              <h3 class="card-name">玉盏结双璧</h3>
+              <div class="card-meta">
+                <span class="card-date">2026.12</span>
+                <span class="card-tag">限定</span>
+              </div>
+            </div>
+          </div>
+        </div>
         <!-- Card: 慢煮余冬 (NEW) - 2026.12 新一期密约 四星思念 -->
         <div
           class="card reveal"
@@ -3697,6 +4023,26 @@
         <div class="frontline-col frontline-col--official">
           <div class="frontline-col-title">📡 官方动态</div>
           <div class="frontline-item">
+            <div class="frontline-item-date">2026.12.29 更新后 — 2027.01.21 04:59</div>
+            <div class="frontline-item-title">
+              ❤️ 白首共此约 · 秦彻五星互动思念「玉盏结双璧」
+            </div>
+            <div class="frontline-item-desc">
+              三年游学归来，肃王举荐你一同辅佐幼帝。「待礼成，便是情彻此生，白首永固。」本期五张限定五星思念任选 3 张，所选思念占五星获取几率 75%；活动结束后暂无获取途径，不进入常驻许愿「极空回响」。大婚预售进行中。
+            </div>
+            <span class="frontline-item-tag frontline-tag-official">卡池</span>
+          </div>
+          <div class="frontline-item">
+            <div class="frontline-item-date">2026.12.26 05:00 — 12.29 更新前</div>
+            <div class="frontline-item-title">
+              🎁 大婚预售礼包 · 最高返利 1100%
+            </div>
+            <div class="frontline-item-desc">
+              预售礼包上架，低至 0.9 折，最高返利 1100%，助力猎人获取心仪思念；更有全新动态头饰、聊天气泡等你获取。
+            </div>
+            <span class="frontline-item-tag frontline-tag-official">预售</span>
+          </div>
+          <div class="frontline-item">
             <div class="frontline-item-date">2026.12.29</div>
             <div class="frontline-item-title">
               👰 三周年版本「白首共此约」正式上线
@@ -3706,7 +4052,7 @@
             </div>
             <span class="frontline-item-tag frontline-tag-official">三周年</span>
           </div>
-          <div class="frontline-item">
+          <div class="frontline-item is-extra">
             <div class="frontline-item-date">2026.12.23 19:30</div>
             <div class="frontline-item-title">
               📺 三周年·沉浸式大喜直播「白首共此约」
@@ -3736,7 +4082,7 @@
             </div>
             <span class="frontline-item-tag frontline-tag-official">福利</span>
           </div>
-          <div class="frontline-item">
+          <div class="frontline-item is-extra">
             <div class="frontline-item-date">2026.12</div>
             <div class="frontline-item-title">
               🎬「秦彻·寂夜花述」PV 展示已公开
@@ -3906,7 +4252,7 @@
           </div>
           <button class="frontline-more" id="frontlineMore" type="button" aria-expanded="false">
             <span class="fm-label">展开全部</span>
-            <span class="fm-count">另有 17 条往期动态</span>
+            <span class="fm-count">另有 19 条往期动态</span>
           </button>
         </div>
 
@@ -4255,27 +4601,20 @@
               </tr>
               <tr>
                 <td class="col-no">32</td>
-                <td class="col-date">12.23 19:30</td>
-                <td class="col-type">三周年直播</td>
-                <td class="col-name">三周年·沉浸式大喜直播「白首共此约」</td>
+                <td class="col-date">12.29 — 01.21</td>
+                <td class="col-type">五男主自选混池</td>
+                <td class="col-name">白首共此约 · 玉盏结双璧（五星互动思念 · 5选3）</td>
                 <td><span class="status-badge upcoming">即将开启</span></td>
               </tr>
               <tr>
                 <td class="col-no">33</td>
-                <td class="col-date">12.29</td>
-                <td class="col-type">三周年版本</td>
-                <td class="col-name">白首共此约</td>
-                <td><span class="status-badge upcoming">即将开启</span></td>
-              </tr>
-              <tr>
-                <td class="col-no">34</td>
                 <td class="col-date">12.29 — 02.25</td>
                 <td class="col-type">密约 · 四星思念</td>
                 <td class="col-name">慢煮余冬（秦彻四星思念 · 密约自选）</td>
                 <td><span class="status-badge upcoming">即将开启</span></td>
               </tr>
               <tr>
-                <td class="col-no">35</td>
+                <td class="col-no">34</td>
                 <td class="col-date">12.17 — 12.30</td>
                 <td class="col-type">四男主混池复刻</td>
                 <td class="col-name">奔涌至昨夜尽头 · 潜入夜</td>
@@ -4300,42 +4639,42 @@
             </thead>
             <tbody>
               <tr>
-                <td class="col-no">36</td>
+                <td class="col-no">35</td>
                 <td class="col-date">01.21 起</td>
                 <td class="col-type">单人限定池</td>
                 <td class="col-name">改装吉普车</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">37</td>
+                <td class="col-no">36</td>
                 <td class="col-date">02.04 起</td>
                 <td class="col-type">情人节混池</td>
                 <td class="col-name">事后清晨</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">38</td>
+                <td class="col-no">37</td>
                 <td class="col-date">04.10 起</td>
                 <td class="col-type">生日卡池</td>
                 <td class="col-name">秦彻生日卡池</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">39</td>
+                <td class="col-no">38</td>
                 <td class="col-date">04.27 起</td>
                 <td class="col-type">春日混池（微恐向）</td>
                 <td class="col-name">鳞片（秦彻）</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">40</td>
+                <td class="col-no">39</td>
                 <td class="col-date">05 月</td>
                 <td class="col-type">单人日卡池</td>
                 <td class="col-name">堕天使大羽翼</td>
                 <td><span class="status-badge predicted">预测</span></td>
               </tr>
               <tr>
-                <td class="col-no">41</td>
+                <td class="col-no">40</td>
                 <td class="col-date">06 月底</td>
                 <td class="col-type">混池</td>
                 <td class="col-name">秘密花园 · 少年体</td>
@@ -4356,14 +4695,14 @@
           为按排期规律或网传信息整理的预测（档期与主题仅供参考）。
         </p>
         <p style="margin-top: 10px">
-          本期重点：12 月 23 日 19:30 三周年·沉浸式大喜直播「白首共此约」开启；
-          12 月 29 日三周年版本「白首共此约」正式上线，新一期「密约」同步开启，秦彻四星思念「慢煮余冬」开放获取，
-          密约活动持续至 2027 年 2 月 25 日 04:59。寂夜花述累计签到进行中，2027 年 1 月 2 日 04:59 截止。
+          本期重点：12 月 26 日 05:00 大婚预售开启；12 月 29 日更新后—2027 年 1 月 21 日 04:59，
+          三周年大婚卡池「白首共此约」开启，秦彻五星互动思念「玉盏结双璧」限时上架；新一期「密约」同日开启，
+          持续至 2027 年 2 月 25 日 04:59。寂夜花述累计签到进行中，2027 年 1 月 2 日 04:59 截止。
         </p>
         <p style="margin-top: 10px">
-          三周年直播、版本与密约为已官宣信息；其余 2026 年 12 月新增预测与 2027 年上半年排期来自网传整理，
+          本轮大婚预售、白首共此约卡池与密约为官方已公开信息；2027 年上半年排期及 12.17—12.30 复刻仍来自网传整理，
           仅整理秦彻相关，含秦彻的混池按整体记录，不列其他男主单独档期。非官方预测的具体日期、主题与形式请以游戏内公告为准。
-          更新于 2026 年 12 月 18 日。
+          更新于 2026 年 12 月 27 日。
         </p>
       </div>
     </section>
@@ -5052,7 +5391,7 @@
           <path d="M12 6L12 20" stroke-width="1" opacity="0.5" />
         </svg>
         <p class="footer-meta">
-          N109 ARCHIVE · SITE VERSION 2026.12.18 三周年「白首共此约」 · LAST UPDATE 2026.12.18
+          N109 ARCHIVE · SITE VERSION 2026.12.27 红绿·大婚「玉盏结双璧」 · LAST UPDATE 2026.12.27
         </p>
       </div>
       <div class="footer-bottom-line"></div>
